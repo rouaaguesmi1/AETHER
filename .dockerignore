@@ -1,0 +1,4 @@
+# The image only needs the installer and the entrypoint; sources are mounted.
+*
+!docker/
+!scripts/

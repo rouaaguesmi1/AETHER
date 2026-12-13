@@ -1,2 +1,9 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Every text file uses LF in the working tree as well: the sources are
+# bind-mounted into Linux containers, where CRLF breaks shell scripts and
+# Python shebangs.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pt  binary
