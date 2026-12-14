@@ -47,9 +47,10 @@ def spawn_robot(context):
         f'/{name}/tf@tf2_msgs/msg/TFMessage[gz.msgs.Pose_V',
         f'/{name}/scan@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan',
         f'/{name}/imu@sensor_msgs/msg/Imu[gz.msgs.IMU',
+        f'/{name}/contacts@ros_gz_interfaces/msg/Contacts[gz.msgs.Contacts',
         f'/{name}/joint_states@sensor_msgs/msg/JointState[gz.msgs.Model',
     ]
-    return [
+    actions = [
         Node(
             package='robot_state_publisher',
             executable='robot_state_publisher',
@@ -78,9 +79,18 @@ def spawn_robot(context):
             ],
             output='screen',
         ),
-        # Wheel odometry starts at zero where the robot spawns, so this fixed
-        # transform places it on the map. Localisation replaces it in milestone 2.
         Node(
+            package='aether_safety',
+            executable='velocity_gate_node',
+            namespace=name,
+            parameters=[sim_time],
+            output='screen',
+        ),
+    ]
+    if argument('localised') == 'false':
+        # Wheel odometry starts at zero where the robot spawns, so this fixed
+        # transform places it on the map as long as nothing else does.
+        actions.append(Node(
             package='tf2_ros',
             executable='static_transform_publisher',
             name='map_to_odom',
@@ -92,8 +102,8 @@ def spawn_robot(context):
             parameters=[sim_time],
             remappings=tf_remappings,
             output='screen',
-        ),
-    ]
+        ))
+    return actions
 
 
 def generate_launch_description():
@@ -104,5 +114,8 @@ def generate_launch_description():
         DeclareLaunchArgument('x', default_value='0.0', description='Start position (m)'),
         DeclareLaunchArgument('y', default_value='0.0', description='Start position (m)'),
         DeclareLaunchArgument('yaw', default_value='0.0', description='Start heading (rad)'),
+        DeclareLaunchArgument(
+            'localised', default_value='false', choices=['true', 'false'],
+            description='Whether another node provides the transform from map to odom'),
         OpaqueFunction(function=spawn_robot),
     ])

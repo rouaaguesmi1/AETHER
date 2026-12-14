@@ -45,7 +45,8 @@ def start_fleet(context):
     for index, robot in enumerate(robots):
         actions.append(include(
             'spawn_robot.launch.py', name=robot.id, index=str(index),
-            x=str(robot.x), y=str(robot.y), yaw=str(robot.yaw)))
+            x=str(robot.x), y=str(robot.y), yaw=str(robot.yaw),
+            localised=LaunchConfiguration('localised').perform(context)))
         if enabled('demo'):
             actions.append(Node(
                 package='aether_bringup',
@@ -83,5 +84,8 @@ def generate_launch_description():
         DeclareLaunchArgument(
             'demo', default_value='true',
             description='Drive every robot around a small square', **switch),
+        DeclareLaunchArgument(
+            'localised', default_value='false',
+            description='Whether localisation is launched separately', **switch),
         OpaqueFunction(function=start_fleet),
     ])

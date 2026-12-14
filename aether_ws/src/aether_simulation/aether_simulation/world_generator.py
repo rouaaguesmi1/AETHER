@@ -23,7 +23,7 @@ DELIVERY = (0.15, 0.65, 0.30)
 CHARGING = (0.95, 0.75, 0.10)
 RESTRICTED = (0.80, 0.15, 0.15)
 
-# Shelves are solid up to this height, so the robots' LiDAR (0.15 m) sees them
+# Shelves are solid up to this height, so the robots' LiDAR (0.21 m) sees them
 # as the planner does: as closed rectangles.
 RACK_BASE_HEIGHT = 0.35
 
@@ -32,6 +32,7 @@ _PLUGINS = (
     ('gz-sim-user-commands-system', 'gz::sim::systems::UserCommands'),
     ('gz-sim-scene-broadcaster-system', 'gz::sim::systems::SceneBroadcaster'),
     ('gz-sim-imu-system', 'gz::sim::systems::Imu'),
+    ('gz-sim-contact-system', 'gz::sim::systems::Contact'),
 )
 
 

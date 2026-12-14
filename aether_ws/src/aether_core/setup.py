@@ -11,7 +11,7 @@ setup(
         ('share/ament_index/resource_index/packages', [f'resource/{package_name}']),
         (f'share/{package_name}', ['package.xml']),
     ],
-    install_requires=['setuptools', 'PyYAML'],
+    install_requires=['setuptools', 'numpy', 'PyYAML'],
     # colcon runs pytest only for packages that declare it here.
     extras_require={'test': ['pytest']},
     zip_safe=False,

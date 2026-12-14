@@ -24,3 +24,6 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Logs of experiment runs; the JSON results are kept
+experiments/results/**/*.log

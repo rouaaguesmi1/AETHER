@@ -51,7 +51,7 @@ class SquareDriver(Node):
         self._turn_speed = self.declare_parameter('turn_speed', 0.8).value
         self._corners = None
         self._next = 0
-        self._command = self.create_publisher(Twist, 'cmd_vel', 10)
+        self._command = self.create_publisher(Twist, 'cmd_vel_request', 10)
         self.create_subscription(Odometry, 'odom', self._on_odometry, 10)
 
     def _on_odometry(self, message):
@@ -73,7 +73,7 @@ class SquareDriver(Node):
         self._command.publish(command)
 
     def stop(self):
-        """Command zero velocity. Gazebo would otherwise keep the last command."""
+        """Request zero velocity, rather than leaving it to the velocity gate's timeout."""
         self._command.publish(Twist())
 
 

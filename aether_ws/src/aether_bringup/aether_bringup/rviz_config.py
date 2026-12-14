@@ -55,6 +55,15 @@ def _robot_displays(name, color):
                     'Head Length': 0.06, 'Head Radius': 0.03,
                 },
             },
+            {
+                'Class': 'rviz_default_plugins/Path',
+                'Name': 'Planned path',
+                'Enabled': True,
+                'Topic': _topic(f'/{name}/plan'),
+                'Color': color,
+                'Line Style': 'Billboards',
+                'Line Width': 0.06,
+            },
         ],
     }
 
@@ -75,6 +84,14 @@ def build_rviz_config(robot_names):
                     'Enabled': True,
                     'Plane Cell Count': 20,
                     'Cell Size': 1,
+                },
+                {
+                    'Class': 'rviz_default_plugins/Map',
+                    'Name': 'Map',
+                    'Enabled': True,
+                    'Topic': _topic('/planning_map', 'Transient Local'),
+                    'Alpha': 0.6,
+                    'Color Scheme': 'map',
                 },
                 {
                     'Class': 'rviz_default_plugins/TF',

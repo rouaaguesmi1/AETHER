@@ -21,6 +21,14 @@
   <xacro:macro name="gazebo_base" params="link">
     <gazebo reference="${link}">
       <xacro:hidden_from_own_lidar/>
+      <sensor name="bumper" type="contact">
+        <update_rate>20</update_rate>
+        <always_on>true</always_on>
+        <contact>
+          <collision>base_footprint_fixed_joint_lump__${link}_collision</collision>
+          <topic>/${ns}/contacts</topic>
+        </contact>
+      </sensor>
     </gazebo>
   </xacro:macro>
 

@@ -53,20 +53,23 @@ def test_wheels_grip_and_casters_slide(tmp_path):
     root = as_sdf('robot_1', 0, tmp_path)
     friction = {
         collision.get('name'): float(collision.findtext('surface/friction/ode/mu', 'nan'))
-        for collision in root.iter('collision')}
+        for collision in root.findall('.//link/collision')}
     casters = [mu for name, mu in friction.items() if 'caster' in name]
     wheels = [mu for name, mu in friction.items() if 'wheel' in name]
     assert casters == [0.0, 0.0], friction
     assert wheels == [1.0, 1.0], friction
 
 
-def test_scenario_footprint_matches_the_model():
-    root = ET.fromstring(urdf('robot_1', 0))
-    chassis = root.find(".//link[@name='base_link']/collision//box")
-    wheel_width = float(root.find(".//link[@name='left_wheel_link']//cylinder").get('length'))
-    wheel_y = {
-        joint.get('name'): float(joint.find('origin').get('xyz').split()[1])
-        for joint in root.iter('joint') if joint.get('type') == 'continuous'}
-    width = wheel_y['left_wheel_joint'] - wheel_y['right_wheel_joint'] + wheel_width
-    assert float(chassis.get('size').split()[0]) == pytest.approx(ROBOT_LENGTH)
-    assert width == pytest.approx(ROBOT_WIDTH)
+def test_bumper_is_the_outline_the_scenario_assumes(tmp_path):
+    root = as_sdf('robot_1', 0, tmp_path)
+    watched = [element.text.strip() for element in root.findall('.//contact/collision')]
+    collisions = {element.get('name'): element for element in root.findall('.//link/collision')}
+    assert len(watched) == 1 and watched[0] in collisions, (watched, list(collisions))
+    size = [float(v) for v in collisions[watched[0]].findtext('.//box/size').split()]
+    assert size[:2] == pytest.approx([ROBOT_LENGTH, ROBOT_WIDTH])
+
+    # Nothing on the robot may stick out beyond the bumper.
+    model = ET.fromstring(urdf('robot_1', 0))
+    wheel = model.find(".//link[@name='left_wheel_link']/visual//cylinder")
+    wheel_y = float(model.find(".//joint[@name='left_wheel_joint']/origin").get('xyz').split()[1])
+    assert wheel_y + float(wheel.get('length')) / 2 <= ROBOT_WIDTH / 2 + 1e-9

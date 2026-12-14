@@ -30,7 +30,8 @@ if [[ "${ROS_DISTRO:-}" == "jazzy" ]]; then
 else
   fail "ROS 2 Jazzy is not sourced (ROS_DISTRO='${ROS_DISTRO:-}')"
 fi
-for package in ros_gz_sim ros_gz_bridge robot_state_publisher xacro rviz2 tf2_ros launch_testing_ros; do
+for package in ros_gz_sim ros_gz_bridge robot_state_publisher xacro rviz2 tf2_ros launch_testing_ros \
+    nav2_amcl nav2_bt_navigator nav2_controller nav2_planner dwb_core slam_toolbox; do
   if ros2 pkg prefix "$package" >/dev/null 2>&1; then
     pass "package $package"
   else
