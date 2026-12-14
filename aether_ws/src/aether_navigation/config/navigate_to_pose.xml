@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!--
+  Drive to a pose: plan once a second, follow the plan, and recover when stuck.
+
+  This replaces Nav2's default tree because of how robots get stuck in a fleet.
+  Two robots that meet head-on stop so close together that neither can turn
+  without its corners touching the other. Only reversing helps, so it comes
+  first here. The default tree tries it last, after about a minute. Once apart,
+  the planner sees the other robot as an obstacle and finds a way around it.
+-->
+<root BTCPP_format="4" main_tree_to_execute="FleetNavigation">
+  <BehaviorTree ID="FleetNavigation">
+    <RecoveryNode number_of_retries="12" name="NavigateWithRecovery">
+      <PipelineSequence name="PlanAndFollow">
+        <RateController hz="1.0">
+          <RecoveryNode number_of_retries="1" name="Plan">
+            <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"
+                               error_code_id="{compute_path_error_code}"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap"
+                                service_name="global_costmap/clear_entirely_global_costmap"/>
+          </RecoveryNode>
+        </RateController>
+        <FollowPath path="{path}" controller_id="FollowPath"
+                    error_code_id="{follow_path_error_code}"/>
+      </PipelineSequence>
+      <ReactiveFallback name="Recover">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <BackUp backup_dist="0.40" backup_speed="0.20" time_allowance="5.0"/>
+          <Sequence name="ClearCostmaps">
+            <ClearEntireCostmap name="ClearLocal"
+                                service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobal"
+                                service_name="global_costmap/clear_entirely_global_costmap"/>
+            <Wait wait_duration="2.0"/>
+          </Sequence>
+          <Spin spin_dist="1.57" time_allowance="5.0"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,182 @@
+{
+  "scenario": "simple",
+  "seed": 3,
+  "robots": [
+    "robot_1",
+    "robot_2",
+    "robot_3"
+  ],
+  "goals": 18,
+  "outcomes": {
+    "reached": 18
+  },
+  "success_rate": 1.0,
+  "duration": 162.6,
+  "collisions": 0,
+  "near_misses": 0,
+  "closest_robot_centres": 0.677,
+  "trips": [
+    {
+      "robot": "robot_2",
+      "station": "pickup_2",
+      "outcome": "reached",
+      "duration": 8.26,
+      "distance": 2.09,
+      "position_error": 0.171,
+      "localisation_error": 0.057
+    },
+    {
+      "robot": "robot_3",
+      "station": "pickup_1",
+      "outcome": "reached",
+      "duration": 17.87,
+      "distance": 7.87,
+      "position_error": 0.153,
+      "localisation_error": 0.048
+    },
+    {
+      "robot": "robot_1",
+      "station": "pickup_3",
+      "outcome": "reached",
+      "duration": 19.92,
+      "distance": 5.99,
+      "position_error": 0.167,
+      "localisation_error": 0.068
+    },
+    {
+      "robot": "robot_2",
+      "station": "delivery_3",
+      "outcome": "reached",
+      "duration": 29.82,
+      "distance": 15.39,
+      "position_error": 0.132,
+      "localisation_error": 0.042
+    },
+    {
+      "robot": "robot_3",
+      "station": "delivery_2",
+      "outcome": "reached",
+      "duration": 25.13,
+      "distance": 14.78,
+      "position_error": 0.12,
+      "localisation_error": 0.014
+    },
+    {
+      "robot": "robot_1",
+      "station": "delivery_1",
+      "outcome": "reached",
+      "duration": 33.5,
+      "distance": 18.27,
+      "position_error": 0.105,
+      "localisation_error": 0.007
+    },
+    {
+      "robot": "robot_2",
+      "station": "pickup_1",
+      "outcome": "reached",
+      "duration": 29.25,
+      "distance": 16.34,
+      "position_error": 0.153,
+      "localisation_error": 0.046
+    },
+    {
+      "robot": "robot_3",
+      "station": "pickup_3",
+      "outcome": "reached",
+      "duration": 30.55,
+      "distance": 16.82,
+      "position_error": 0.141,
+      "localisation_error": 0.065
+    },
+    {
+      "robot": "robot_1",
+      "station": "pickup_2",
+      "outcome": "reached",
+      "duration": 30.08,
+      "distance": 16.64,
+      "position_error": 0.149,
+      "localisation_error": 0.056
+    },
+    {
+      "robot": "robot_2",
+      "station": "delivery_3",
+      "outcome": "reached",
+      "duration": 28.52,
+      "distance": 16.37,
+      "position_error": 0.134,
+      "localisation_error": 0.044
+    },
+    {
+      "robot": "robot_3",
+      "station": "delivery_1",
+      "outcome": "reached",
+      "duration": 27.58,
+      "distance": 16.78,
+      "position_error": 0.105,
+      "localisation_error": 0.015
+    },
+    {
+      "robot": "robot_1",
+      "station": "delivery_2",
+      "outcome": "reached",
+      "duration": 26.19,
+      "distance": 15.01,
+      "position_error": 0.102,
+      "localisation_error": 0.01
+    },
+    {
+      "robot": "robot_2",
+      "station": "pickup_3",
+      "outcome": "reached",
+      "duration": 27.59,
+      "distance": 15.81,
+      "position_error": 0.152,
+      "localisation_error": 0.06
+    },
+    {
+      "robot": "robot_3",
+      "station": "pickup_2",
+      "outcome": "reached",
+      "duration": 27.42,
+      "distance": 14.86,
+      "position_error": 0.168,
+      "localisation_error": 0.055
+    },
+    {
+      "robot": "robot_1",
+      "station": "pickup_1",
+      "outcome": "reached",
+      "duration": 26.86,
+      "distance": 15.39,
+      "position_error": 0.151,
+      "localisation_error": 0.047
+    },
+    {
+      "robot": "robot_2",
+      "station": "delivery_3",
+      "outcome": "reached",
+      "duration": 26.11,
+      "distance": 14.94,
+      "position_error": 0.129,
+      "localisation_error": 0.044
+    },
+    {
+      "robot": "robot_3",
+      "station": "delivery_1",
+      "outcome": "reached",
+      "duration": 24.94,
+      "distance": 14.75,
+      "position_error": 0.108,
+      "localisation_error": 0.012
+    },
+    {
+      "robot": "robot_1",
+      "station": "delivery_2",
+      "outcome": "reached",
+      "duration": 25.43,
+      "distance": 14.6,
+      "position_error": 0.127,
+      "localisation_error": 0.039
+    }
+  ]
+}

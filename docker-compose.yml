@@ -1,0 +1,32 @@
+# Development and simulation environment.
+#
+#   docker compose build
+#   docker compose run --rm sim colcon build --symlink-install
+#   docker compose run --rm sim ros2 launch aether_bringup navigation.launch.py gui:=false rviz:=false
+#
+# To open the Gazebo and RViz windows on Windows 11, add the WSLg override:
+#
+#   docker compose -f docker-compose.yml -f docker/compose.wslg.yml run --rm sim \
+#     ros2 launch aether_bringup navigation.launch.py
+services:
+  sim:
+    image: aether/sim:jazzy
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    init: true
+    # Fast DDS exchanges messages between processes through /dev/shm.
+    shm_size: 1gb
+    environment:
+      # Keep simulations in different containers from hearing one another.
+      ROS_AUTOMATIC_DISCOVERY_RANGE: LOCALHOST
+    volumes:
+      # Build products stay in a Docker volume, away from the source tree
+      # (and from OneDrive or other file synchronisation).
+      - workspace:/aether/aether_ws
+      - ./aether_ws/src:/aether/aether_ws/src
+      - ./scripts:/aether/scripts:ro
+      - ./experiments:/aether/experiments
+
+volumes:
+  workspace:

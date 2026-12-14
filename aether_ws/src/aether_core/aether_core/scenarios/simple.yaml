@@ -1,0 +1,46 @@
+# Scenario A: a small warehouse with wide corridors, few obstacles and three robots.
+# Lengths in metres, angles in radians. The origin is the centre of the floor.
+name: simple
+description: Small warehouse with wide corridors and three robots
+
+warehouse:
+  size_x: 16.0
+  size_y: 12.0
+  wall_height: 1.5
+  wall_thickness: 0.2
+
+# Three rows of two. Corridors between rows are 2.2 m wide; the central
+# cross-corridor is 1.5 m wide.
+shelves:
+  - {id: shelf_1, x: -2.0, y: 3.0, length: 3.0, width: 0.8, height: 1.8}
+  - {id: shelf_2, x: 2.5, y: 3.0, length: 3.0, width: 0.8, height: 1.8}
+  - {id: shelf_3, x: -2.0, y: 0.0, length: 3.0, width: 0.8, height: 1.8}
+  - {id: shelf_4, x: 2.5, y: 0.0, length: 3.0, width: 0.8, height: 1.8}
+  - {id: shelf_5, x: -2.0, y: -3.0, length: 3.0, width: 0.8, height: 1.8}
+  - {id: shelf_6, x: 2.5, y: -3.0, length: 3.0, width: 0.8, height: 1.8}
+
+obstacles:
+  - {id: pillar_1, x: 5.4, y: 1.5, length: 0.4, width: 0.4, height: 1.5}
+  - {id: crate_1, x: 0.25, y: -5.2, length: 0.8, width: 0.6, height: 0.6, yaw: 0.4}
+
+pickup_stations:
+  - {id: pickup_1, x: -7.2, y: 3.0, length: 1.0, width: 1.0}
+  - {id: pickup_2, x: -7.2, y: 0.0, length: 1.0, width: 1.0}
+  - {id: pickup_3, x: -7.2, y: -3.0, length: 1.0, width: 1.0}
+
+delivery_stations:
+  - {id: delivery_1, x: 7.2, y: 3.0, length: 1.0, width: 1.0}
+  - {id: delivery_2, x: 7.2, y: 0.0, length: 1.0, width: 1.0}
+  - {id: delivery_3, x: 7.2, y: -3.0, length: 1.0, width: 1.0}
+
+charging_stations:
+  - {id: charger_1, x: -4.0, y: 5.4, length: 0.8, width: 0.8}
+  - {id: charger_2, x: -2.5, y: 5.4, length: 0.8, width: 0.8}
+
+restricted_zones:
+  - {id: restricted_1, x: 6.6, y: -5.2, length: 2.4, width: 1.2}
+
+robots:
+  - {id: robot_1, x: -5.5, y: 2.4}
+  - {id: robot_2, x: -5.5, y: -0.6}
+  - {id: robot_3, x: -5.5, y: -3.6}

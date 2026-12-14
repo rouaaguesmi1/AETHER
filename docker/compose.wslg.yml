@@ -1,0 +1,8 @@
+# Show container windows on the Windows 11 desktop through WSLg.
+services:
+  sim:
+    environment:
+      DISPLAY: ":0"
+      QT_X11_NO_MITSHM: "1"
+    volumes:
+      - /run/desktop/mnt/host/wslg/.X11-unix:/tmp/.X11-unix
