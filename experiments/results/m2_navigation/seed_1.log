@@ -1,0 +1,1348 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-14-14-28-38-381185-e05352ad7858-2348
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [2366]
+[INFO] [parameter_bridge-2]: process started with pid [2367]
+[INFO] [tf_aggregator-3]: process started with pid [2368]
+[INFO] [robot_state_publisher-4]: process started with pid [2369]
+[INFO] [parameter_bridge-5]: process started with pid [2370]
+[INFO] [create-6]: process started with pid [2371]
+[INFO] [velocity_gate_node-7]: process started with pid [2372]
+[INFO] [robot_state_publisher-8]: process started with pid [2373]
+[INFO] [parameter_bridge-9]: process started with pid [2374]
+[INFO] [create-10]: process started with pid [2375]
+[INFO] [velocity_gate_node-11]: process started with pid [2376]
+[INFO] [robot_state_publisher-12]: process started with pid [2377]
+[INFO] [parameter_bridge-13]: process started with pid [2382]
+[INFO] [create-14]: process started with pid [2383]
+[INFO] [velocity_gate_node-15]: process started with pid [2386]
+[INFO] [map_server-16]: process started with pid [2389]
+[INFO] [map_server-17]: process started with pid [2390]
+[INFO] [lifecycle_manager-18]: process started with pid [2391]
+[INFO] [component_container_isolated-19]: process started with pid [2393]
+[INFO] [lifecycle_manager-20]: process started with pid [2394]
+[INFO] [component_container_isolated-21]: process started with pid [2401]
+[INFO] [lifecycle_manager-22]: process started with pid [2408]
+[INFO] [component_container_isolated-23]: process started with pid [2409]
+[INFO] [lifecycle_manager-24]: process started with pid [2419]
+[INFO] [station_tour-25]: process started with pid [2420]
+[parameter_bridge-2] [0m[INFO] [1797258519.852311200] [clock_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.903021532] [robot_1.gazebo_bridge]: Creating ROS->GZ Bridge: [/robot_1/cmd_vel (geometry_msgs/msg/Twist) -> /robot_1/cmd_vel (gz.msgs.Twist)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.924178712] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/odom (gz.msgs.Odometry) -> /robot_1/odom (nav_msgs/msg/Odometry)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.941248854] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/ground_truth/odom (gz.msgs.Odometry) -> /robot_1/ground_truth/odom (nav_msgs/msg/Odometry)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.942077309] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/tf (gz.msgs.Pose_V) -> /robot_1/tf (tf2_msgs/msg/TFMessage)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.959484180] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/scan (gz.msgs.LaserScan) -> /robot_1/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.979264981] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/imu (gz.msgs.IMU) -> /robot_1/imu (sensor_msgs/msg/Imu)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258519.980488715] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/contacts (gz.msgs.Contacts) -> /robot_1/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)[0m
+[parameter_bridge-5] [0m[INFO] [1797258520.018109758] [robot_1.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_1/joint_states (gz.msgs.Model) -> /robot_1/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)[0m
+[robot_state_publisher-12] [0m[INFO] [1797258520.451277514] [robot_3.robot_state_publisher]: Robot initialized[0m
+[robot_state_publisher-8] [0m[INFO] [1797258520.485930557] [robot_2.robot_state_publisher]: Robot initialized[0m
+[lifecycle_manager-24] [0m[INFO] [1797258520.700985405] [robot_3.lifecycle_manager]: Creating[0m
+[lifecycle_manager-24] [0m[INFO] [1797258520.707914076] [robot_3.lifecycle_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[robot_state_publisher-4] [0m[INFO] [1797258520.728124279] [robot_1.robot_state_publisher]: Robot initialized[0m
+[map_server-17] [0m[INFO] [1797258520.949733937] [planning_map_server]: 
+[map_server-17] 	planning_map_server lifecycle node launched. 
+[map_server-17] 	Waiting on external lifecycle transitions to activate
+[map_server-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[map_server-17] [0m[INFO] [1797258520.949922937] [planning_map_server]: Creating[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.151760372] [robot_2.gazebo_bridge]: Creating ROS->GZ Bridge: [/robot_2/cmd_vel (geometry_msgs/msg/Twist) -> /robot_2/cmd_vel (gz.msgs.Twist)] (Lazy 0)[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.231852138] [robot_3.navigation]: Load Library: /opt/ros/jazzy/lib/libamcl_core.so[0m
+[lifecycle_manager-22] [0m[INFO] [1797258521.243988326] [robot_2.lifecycle_manager]: Creating[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.273201996] [robot_3.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.273277362] [robot_3.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.281129625] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/odom (gz.msgs.Odometry) -> /robot_2/odom (nav_msgs/msg/Odometry)] (Lazy 0)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.293710076] [lifecycle_manager_maps]: Creating[0m
+[lifecycle_manager-22] [0m[INFO] [1797258521.302386246] [robot_2.lifecycle_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.320927563] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/ground_truth/odom (gz.msgs.Odometry) -> /robot_2/ground_truth/odom (nav_msgs/msg/Odometry)] (Lazy 0)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.336233669] [lifecycle_manager_maps]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[map_server-16] [0m[INFO] [1797258521.343298623] [map_server]: 
+[map_server-16] 	map_server lifecycle node launched. 
+[map_server-16] 	Waiting on external lifecycle transitions to activate
+[map_server-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[map_server-16] [0m[INFO] [1797258521.343779232] [map_server]: Creating[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.350357932] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/tf (gz.msgs.Pose_V) -> /robot_2/tf (tf2_msgs/msg/TFMessage)] (Lazy 0)[0m
+[lifecycle_manager-20] [0m[INFO] [1797258521.371331818] [robot_1.lifecycle_manager]: Creating[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.403101312] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/scan (gz.msgs.LaserScan) -> /robot_2/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.408021049] [lifecycle_manager_maps]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.408381019] [lifecycle_manager_maps]: [34m[1mConfiguring map_server[0m[0m[0m
+[map_server-16] [0m[INFO] [1797258521.409140319] [map_server]: Configuring[0m
+[map_server-16] [0m[INFO] [1797258521.409229110] [map_io]: Loading yaml file: /tmp/aether_m5i1402o/map.yaml[0m
+[map_server-16] [0m[INFO] [1797258521.409935621] [map_io]: resolution: 0.05[0m
+[map_server-16] [0m[INFO] [1797258521.409960376] [map_io]: origin[0]: -8.2[0m
+[map_server-16] [0m[INFO] [1797258521.409965057] [map_io]: origin[1]: -6.2[0m
+[map_server-16] [0m[INFO] [1797258521.409969579] [map_io]: origin[2]: 0[0m
+[map_server-16] [0m[INFO] [1797258521.409972853] [map_io]: free_thresh: 0.196[0m
+[map_server-16] [0m[INFO] [1797258521.409975850] [map_io]: occupied_thresh: 0.65[0m
+[map_server-16] [0m[INFO] [1797258521.409979939] [map_io]: mode: trinary[0m
+[map_server-16] [0m[INFO] [1797258521.409983448] [map_io]: negate: 0[0m
+[map_server-16] [0m[INFO] [1797258521.410183060] [map_io]: Loading image_file: /tmp/aether_m5i1402o/map.pgm[0m
+[lifecycle_manager-20] [0m[INFO] [1797258521.410255073] [robot_1.lifecycle_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.416432347] [robot_3.gazebo_bridge]: Creating ROS->GZ Bridge: [/robot_3/cmd_vel (geometry_msgs/msg/Twist) -> /robot_3/cmd_vel (gz.msgs.Twist)] (Lazy 0)[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.437777818] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/odom (gz.msgs.Odometry) -> /robot_3/odom (nav_msgs/msg/Odometry)] (Lazy 0)[0m
+[map_server-16] [0m[INFO] [1797258521.422732756] [map_io]: Read map /tmp/aether_m5i1402o/map.pgm: 328 X 248 map @ 0.05 m/cell[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.427010658] [robot_1.navigation]: Load Library: /opt/ros/jazzy/lib/libamcl_core.so[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.456114799] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/imu (gz.msgs.IMU) -> /robot_2/imu (sensor_msgs/msg/Imu)] (Lazy 0)[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.461507087] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/contacts (gz.msgs.Contacts) -> /robot_2/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.473224126] [robot_1.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.473285457] [robot_1.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[parameter_bridge-9] [0m[INFO] [1797258521.476398444] [robot_2.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_2/joint_states (gz.msgs.Model) -> /robot_2/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.541756924] [lifecycle_manager_maps]: [34m[1mConfiguring planning_map_server[0m[0m[0m
+[map_server-17] [0m[INFO] [1797258521.547004330] [planning_map_server]: Configuring[0m
+[map_server-17] [0m[INFO] [1797258521.547149409] [map_io]: Loading yaml file: /tmp/aether_m5i1402o/planning_map.yaml[0m
+[map_server-17] [0m[INFO] [1797258521.547700152] [map_io]: resolution: 0.05[0m
+[map_server-17] [0m[INFO] [1797258521.547716112] [map_io]: origin[0]: -8.2[0m
+[map_server-17] [0m[INFO] [1797258521.547719243] [map_io]: origin[1]: -6.2[0m
+[map_server-17] [0m[INFO] [1797258521.547723856] [map_io]: origin[2]: 0[0m
+[map_server-17] [0m[INFO] [1797258521.547726980] [map_io]: free_thresh: 0.196[0m
+[map_server-17] [0m[INFO] [1797258521.547730107] [map_io]: occupied_thresh: 0.65[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_3/amcl' in container '/robot_3/navigation'
+[map_server-17] [0m[INFO] [1797258521.547735329] [map_io]: mode: trinary[0m
+[map_server-17] [0m[INFO] [1797258521.547739162] [map_io]: negate: 0[0m
+[map_server-17] [0m[INFO] [1797258521.552575686] [map_io]: Loading image_file: /tmp/aether_m5i1402o/planning_map.pgm[0m
+[map_server-17] [0m[INFO] [1797258521.555838382] [map_io]: Read map /tmp/aether_m5i1402o/planning_map.pgm: 328 X 248 map @ 0.05 m/cell[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.552574490] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/ground_truth/odom (gz.msgs.Odometry) -> /robot_3/ground_truth/odom (nav_msgs/msg/Odometry)] (Lazy 0)[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.555538408] [robot_3.amcl]: 
+[component_container_isolated-23] 	amcl lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.556114757] [robot_3.amcl]: Creating[0m
+[create-6] [0m[INFO] [1797258521.569618784] [robot_1.spawner]: Entity creation successful.[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.584562911] [robot_3.navigation]: Load Library: /opt/ros/jazzy/lib/libcontroller_server_core.so[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.587189071] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/tf (gz.msgs.Pose_V) -> /robot_3/tf (tf2_msgs/msg/TFMessage)] (Lazy 0)[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.595573742] [robot_3.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.595627295] [robot_3.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.611916747] [lifecycle_manager_maps]: [34m[1mActivating map_server[0m[0m[0m
+[map_server-16] [0m[INFO] [1797258521.612340271] [map_server]: Activating[0m
+[map_server-16] [0m[INFO] [1797258521.612613455] [map_server]: Creating bond (map_server) to lifecycle manager.[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.652391470] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/scan (gz.msgs.LaserScan) -> /robot_3/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)[0m
+[create-10] [0m[INFO] [1797258521.670137042] [robot_2.spawner]: Entity creation successful.[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.680532662] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/imu (gz.msgs.IMU) -> /robot_3/imu (sensor_msgs/msg/Imu)] (Lazy 0)[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.716819701] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/contacts (gz.msgs.Contacts) -> /robot_3/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.751214767] [lifecycle_manager_maps]: Server map_server connected with bond.[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.751322080] [lifecycle_manager_maps]: [34m[1mActivating planning_map_server[0m[0m[0m
+[parameter_bridge-13] [0m[INFO] [1797258521.756339649] [robot_3.gazebo_bridge]: Creating GZ->ROS Bridge: [/robot_3/joint_states (gz.msgs.Model) -> /robot_3/joint_states (sensor_msgs/msg/JointState)] (Lazy 0)[0m
+[map_server-17] [0m[INFO] [1797258521.760020095] [planning_map_server]: Activating[0m
+[map_server-17] [0m[INFO] [1797258521.760291499] [planning_map_server]: Creating bond (planning_map_server) to lifecycle manager.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_1/amcl' in container '/robot_1/navigation'
+[component_container_isolated-19] [0m[INFO] [1797258521.764294648] [robot_1.amcl]: 
+[component_container_isolated-19] 	amcl lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.764774972] [robot_1.amcl]: Creating[0m
+[create-14] [0m[INFO] [1797258521.775207276] [robot_3.spawner]: Entity creation successful.[0m
+[INFO] [create-6]: process has finished cleanly [pid 2371]
+[component_container_isolated-19] [0m[INFO] [1797258521.792973342] [robot_1.navigation]: Load Library: /opt/ros/jazzy/lib/libcontroller_server_core.so[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.803503968] [robot_1.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.803569641] [robot_1.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.840826118] [robot_3.controller_server]: 
+[component_container_isolated-23] 	controller_server lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.848195017] [robot_3.controller_server]: Creating controller server[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.888316482] [lifecycle_manager_maps]: Server planning_map_server connected with bond.[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.888408646] [lifecycle_manager_maps]: [34m[1mManaged nodes are active[0m[0m[0m
+[lifecycle_manager-18] [0m[INFO] [1797258521.888423455] [lifecycle_manager_maps]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.917894137] [robot_1.controller_server]: 
+[component_container_isolated-19] 	controller_server lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-19] [0m[INFO] [1797258521.932574292] [robot_1.controller_server]: Creating controller server[0m
+[INFO] [create-10]: process has finished cleanly [pid 2375]
+[component_container_isolated-23] [0m[INFO] [1797258521.976316767] [robot_3.local_costmap.local_costmap]: 
+[component_container_isolated-23] 	local_costmap lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-23] [0m[INFO] [1797258521.981485828] [robot_3.local_costmap.local_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_3/controller_server' in container '/robot_3/navigation'
+[component_container_isolated-23] [0m[INFO] [1797258522.021233863] [robot_3.navigation]: Load Library: /opt/ros/jazzy/lib/libplanner_server_core.so[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.022930680] [robot_3.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.022977652] [robot_3.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[INFO] [create-14]: process has finished cleanly [pid 2383]
+[component_container_isolated-19] [0m[INFO] [1797258522.062203147] [robot_1.local_costmap.local_costmap]: 
+[component_container_isolated-19] 	local_costmap lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.063307639] [robot_1.local_costmap.local_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_1/controller_server' in container '/robot_1/navigation'
+[component_container_isolated-19] [0m[INFO] [1797258522.083786484] [robot_1.navigation]: Load Library: /opt/ros/jazzy/lib/libplanner_server_core.so[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.085574611] [robot_1.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.085613663] [robot_1.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.101986458] [robot_3.planner_server]: 
+[component_container_isolated-23] 	planner_server lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.104372264] [robot_3.planner_server]: Creating[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.167804157] [robot_1.planner_server]: 
+[component_container_isolated-19] 	planner_server lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.171160290] [robot_1.planner_server]: Creating[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.185887290] [robot_3.global_costmap.global_costmap]: 
+[component_container_isolated-23] 	global_costmap lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.186572251] [robot_3.global_costmap.global_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_3/planner_server' in container '/robot_3/navigation'
+[component_container_isolated-23] [0m[INFO] [1797258522.200510492] [robot_3.navigation]: Load Library: /opt/ros/jazzy/lib/libbehavior_server_core.so[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.204035034] [robot_3.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.204097330] [robot_3.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.256951920] [robot_1.global_costmap.global_costmap]: 
+[component_container_isolated-19] 	global_costmap lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_1/planner_server' in container '/robot_1/navigation'
+[component_container_isolated-19] [0m[INFO] [1797258522.257968734] [robot_1.global_costmap.global_costmap]: Creating Costmap[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.273130568] [robot_1.navigation]: Load Library: /opt/ros/jazzy/lib/libbehavior_server_core.so[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.280787806] [robot_1.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.280869176] [robot_1.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.298554305] [robot_3.behavior_server]: 
+[component_container_isolated-23] 	behavior_server lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_3/behavior_server' in container '/robot_3/navigation'
+[component_container_isolated-23] [0m[INFO] [1797258522.353263291] [robot_3.navigation]: Load Library: /opt/ros/jazzy/lib/libbt_navigator_core.so[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.360937761] [robot_3.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.361003029] [robot_3.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.438344258] [robot_1.behavior_server]: 
+[component_container_isolated-19] 	behavior_server lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_1/behavior_server' in container '/robot_1/navigation'
+[component_container_isolated-19] [0m[INFO] [1797258522.482492720] [robot_1.navigation]: Load Library: /opt/ros/jazzy/lib/libbt_navigator_core.so[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.489723767] [robot_1.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.490012284] [robot_1.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[lifecycle_manager-24] [0m[INFO] [1797258522.505436824] [robot_3.lifecycle_manager]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[lifecycle_manager-24] [0m[INFO] [1797258522.505515167] [robot_3.lifecycle_manager]: [34m[1mConfiguring amcl[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.506168558] [robot_3.amcl]: Configuring[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.506298148] [robot_3.amcl]: initTransforms[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.533661381] [robot_3.bt_navigator]: 
+[component_container_isolated-23] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-23] 	Waiting on external lifecycle transitions to activate
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_3/bt_navigator' in container '/robot_3/navigation'
+[component_container_isolated-23] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.547264912] [robot_3.bt_navigator]: Creating[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.585224722] [robot_1.bt_navigator]: 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_1/bt_navigator' in container '/robot_1/navigation'
+[component_container_isolated-19] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-19] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.586427876] [robot_1.bt_navigator]: Creating[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.592441086] [robot_3.amcl]: initPubSub[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.618286431] [robot_3.amcl]: Subscribed to map topic.[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.634361638] [robot_3.amcl]: Received a 328 X 248 map @ 0.050 m/pix[0m
+[lifecycle_manager-24] [0m[INFO] [1797258522.637398607] [robot_3.lifecycle_manager]: [34m[1mConfiguring controller_server[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.638681415] [robot_3.controller_server]: Configuring controller interface[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.638722653] [robot_3.controller_server]: getting progress checker plugins..[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.639516880] [robot_3.controller_server]: getting goal checker plugins..[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.639779096] [robot_3.controller_server]: Controller frequency set to 10.0000Hz[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.639846421] [robot_3.local_costmap.local_costmap]: Configuring[0m
+[lifecycle_manager-20] [0m[INFO] [1797258522.647093292] [robot_1.lifecycle_manager]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[lifecycle_manager-20] [0m[INFO] [1797258522.647157351] [robot_1.lifecycle_manager]: [34m[1mConfiguring amcl[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.647730004] [robot_1.amcl]: Configuring[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.647844413] [robot_1.amcl]: initTransforms[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.680333242] [robot_3.local_costmap.local_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.682491668] [robot_1.amcl]: initPubSub[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.689837297] [robot_3.local_costmap.local_costmap]: Subscribed to Topics: scan[0m
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="aether_robot"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="aether_robot"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[component_container_isolated-23] [0m[INFO] [1797258522.710344440] [robot_3.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.710437323] [robot_3.local_costmap.local_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.716534962] [robot_3.local_costmap.local_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.722042057] [robot_1.amcl]: Subscribed to map topic.[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.751472654] [robot_1.amcl]: Received a 328 X 248 map @ 0.050 m/pix[0m
+[lifecycle_manager-20] [0m[INFO] [1797258522.771947099] [robot_1.lifecycle_manager]: [34m[1mConfiguring controller_server[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.772702473] [robot_1.controller_server]: Configuring controller interface[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.772753648] [robot_1.controller_server]: getting progress checker plugins..[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.779223265] [robot_1.controller_server]: getting goal checker plugins..[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.789012491] [robot_1.controller_server]: Controller frequency set to 10.0000Hz[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.789378995] [robot_1.local_costmap.local_costmap]: Configuring[0m
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="aether_robot"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[component_container_isolated-23] [0m[INFO] [1797258522.825170656] [robot_3.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker[0m
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="aether_robot"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[component_container_isolated-23] [0m[INFO] [1797258522.831866060] [robot_3.controller_server]: Controller Server has progress_checker  progress checkers available.[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.833496952] [robot_3.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.836429522] [robot_1.local_costmap.local_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.844157075] [robot_3.controller_server]: Controller Server has goal_checker  goal checkers available.[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.847647520] [robot_3.controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner[0m
+[component_container_isolated-23] [0m[INFO] [1797258522.871410972] [robot_3.controller_server]: Setting transform_tolerance to 0.300000[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.910948953] [robot_1.local_costmap.local_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.937713131] [robot_1.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.937771026] [robot_1.local_costmap.local_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258522.953931342] [robot_1.local_costmap.local_costmap]: Initialized plugin "inflation_layer"[0m
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="aether_robot"]/link[@name="base_footprint"]/sensor[@name="imu"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[component_container_isolated-23] [0m[INFO] [1797258522.989592639] [robot_3.controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)[0m
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="aether_robot"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[component_container_isolated-23] [0m[INFO] [1797258523.001661113] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.001888257] [robot_3.controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.002383156] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.002512592] [robot_3.controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.002715743] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.002841025] [robot_3.controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.003072933] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.003187007] [robot_3.controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.003675485] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.003794580] [robot_3.controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.004155344] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.004277734] [robot_3.controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.004587897] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.004770431] [robot_3.controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.005061391] [robot_3.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.005086031] [robot_3.controller_server]: Controller Server has FollowPath  controllers available.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258523.040251907] [robot_3.lifecycle_manager]: [34m[1mConfiguring planner_server[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.043539482] [robot_3.planner_server]: Configuring[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.043656993] [robot_3.global_costmap.global_costmap]: Configuring[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.063799102] [robot_3.global_costmap.global_costmap]: Using plugin "static_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.066003265] [robot_3.global_costmap.global_costmap]: Subscribing to the map topic (/planning_map) with transient local durability[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.076017912] [robot_3.global_costmap.global_costmap]: Initialized plugin "static_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.076072670] [robot_3.global_costmap.global_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.077111919] [robot_3.global_costmap.global_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.090814152] [robot_3.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.090874811] [robot_3.global_costmap.global_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.090950415] [robot_1.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.092009614] [robot_3.global_costmap.global_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.092282643] [robot_1.controller_server]: Controller Server has progress_checker  progress checkers available.[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.092896104] [robot_1.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.103835166] [robot_1.controller_server]: Controller Server has goal_checker  goal checkers available.[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.108217011] [robot_1.controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.126091103] [robot_1.controller_server]: Setting transform_tolerance to 0.300000[0m
+[tf_aggregator-3] [0m[INFO] [1797258523.135218496] [tf_aggregator]: Following /robot_1/tf[0m
+[tf_aggregator-3] [0m[INFO] [1797258523.147475749] [tf_aggregator]: Following /robot_1/tf_static[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.169458679] [robot_1.controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.170350215] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.170470864] [robot_1.controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.170790321] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.170873961] [robot_1.controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.171002730] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.171087504] [robot_1.controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.171205181] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.171287874] [robot_1.controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.171633528] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.171758677] [robot_1.controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.172074063] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.172171649] [robot_1.controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.172399384] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.172499307] [robot_1.controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.172737407] [robot_1.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.172760084] [robot_1.controller_server]: Controller Server has FollowPath  controllers available.[0m
+[tf_aggregator-3] [0m[INFO] [1797258523.189664371] [tf_aggregator]: Following /robot_2/tf[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.199541695] [robot_3.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 328 X 248 at 0.050000 m/pix[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.200571233] [robot_3.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.200618202] [robot_3.planner_server]: Configuring plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.209073712] [robot_3.planner_server]: Planner Server has GridBased  planners available.[0m
+[tf_aggregator-3] [0m[INFO] [1797258523.211065613] [tf_aggregator]: Following /robot_2/tf_static[0m
+[lifecycle_manager-20] [0m[INFO] [1797258523.224506309] [robot_1.lifecycle_manager]: [34m[1mConfiguring planner_server[0m[0m[0m
+[tf_aggregator-3] [0m[INFO] [1797258523.224945108] [tf_aggregator]: Following /robot_3/tf[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.225475002] [robot_1.planner_server]: Configuring[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.225546002] [robot_1.global_costmap.global_costmap]: Configuring[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.246283608] [robot_2.navigation]: Load Library: /opt/ros/jazzy/lib/libamcl_core.so[0m
+[tf_aggregator-3] [0m[INFO] [1797258523.253764295] [tf_aggregator]: Following /robot_3/tf_static[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.258047548] [robot_1.global_costmap.global_costmap]: Using plugin "static_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.269619576] [robot_1.global_costmap.global_costmap]: Subscribing to the map topic (/planning_map) with transient local durability[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.272767865] [robot_1.global_costmap.global_costmap]: Initialized plugin "static_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.272830880] [robot_1.global_costmap.global_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.285742794] [robot_1.global_costmap.global_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.288623351] [robot_2.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.288704998] [robot_2.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[lifecycle_manager-24] [0m[INFO] [1797258523.299758415] [robot_3.lifecycle_manager]: [34m[1mConfiguring behavior_server[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.300824415] [robot_3.behavior_server]: Configuring[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.314036817] [robot_1.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.314101911] [robot_1.global_costmap.global_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.318588936] [robot_1.global_costmap.global_costmap]: Initialized plugin "inflation_layer"[0m
+[lifecycle_manager-22] [0m[INFO] [1797258523.326067210] [robot_2.lifecycle_manager]: Waiting for service amcl/get_state...[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.333064223] [robot_3.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.335747351] [robot_3.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.339049844] [robot_3.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.350236831] [robot_3.behavior_server]: Configuring spin[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.413169164] [robot_1.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 328 X 248 at 0.050000 m/pix[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.413394729] [robot_1.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.413440942] [robot_1.planner_server]: Configuring plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.422823378] [robot_1.planner_server]: Planner Server has GridBased  planners available.[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.425509765] [robot_3.behavior_server]: Configuring backup[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.446092915] [robot_2.amcl]: 
+[component_container_isolated-21] 	amcl lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_2/amcl' in container '/robot_2/navigation'
+[component_container_isolated-21] [0m[INFO] [1797258523.446648730] [robot_2.amcl]: Creating[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.461264131] [robot_2.navigation]: Load Library: /opt/ros/jazzy/lib/libcontroller_server_core.so[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.468884004] [robot_2.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.470166471] [robot_2.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.478074848] [robot_3.behavior_server]: Configuring wait[0m
+[lifecycle_manager-20] [0m[INFO] [1797258523.500113806] [robot_1.lifecycle_manager]: [34m[1mConfiguring behavior_server[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.504169016] [robot_1.behavior_server]: Configuring[0m
+[lifecycle_manager-24] [0m[INFO] [1797258523.529478008] [robot_3.lifecycle_manager]: [34m[1mConfiguring bt_navigator[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.530087995] [robot_3.bt_navigator]: Configuring[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.536209203] [robot_1.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.542041371] [robot_1.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.545906134] [robot_1.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait[0m
+[component_container_isolated-23] [0m[INFO] [1797258523.571556652] [robot_3.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.575721109] [robot_1.behavior_server]: Configuring spin[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.673238628] [robot_2.controller_server]: 
+[component_container_isolated-21] 	controller_server lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-21] [0m[INFO] [1797258523.677833988] [robot_2.controller_server]: Creating controller server[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.724721301] [robot_1.behavior_server]: Configuring backup[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.784068593] [robot_1.behavior_server]: Configuring wait[0m
+[lifecycle_manager-20] [0m[INFO] [1797258523.851194450] [robot_1.lifecycle_manager]: [34m[1mConfiguring bt_navigator[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.852669590] [robot_1.bt_navigator]: Configuring[0m
+[component_container_isolated-19] [0m[INFO] [1797258523.873697728] [robot_1.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator[0m
+[parameter_bridge-13] [0m[INFO] [1797258524.063762800] [robot_3.gazebo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)[0m
+[parameter_bridge-9] [0m[INFO] [1797258524.065031109] [robot_2.gazebo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)[0m
+[parameter_bridge-5] [0m[INFO] [1797258524.066033597] [robot_1.gazebo_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)[0m
+[lifecycle_manager-20] [0m[INFO] [1797258524.186964333] [robot_1.lifecycle_manager]: [34m[1mActivating amcl[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.190344943] [robot_1.amcl]: Activating[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.190587267] [robot_1.amcl]: initialPoseReceived[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.190737811] [robot_1.amcl]: Setting pose (0.152000): -5.500 2.400 0.000[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.192335869] [robot_1.amcl]: Creating bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.280017913] [robot_2.local_costmap.local_costmap]: 
+[component_container_isolated-21] 	local_costmap lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.281286085] [robot_2.local_costmap.local_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_2/controller_server' in container '/robot_2/navigation'
+[component_container_isolated-21] [0m[INFO] [1797258524.312963069] [robot_2.navigation]: Load Library: /opt/ros/jazzy/lib/libplanner_server_core.so[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.317999288] [robot_2.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.318084510] [robot_2.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[lifecycle_manager-20] [0m[INFO] [1797258524.353780249] [robot_1.lifecycle_manager]: Server amcl connected with bond.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258524.353866840] [robot_1.lifecycle_manager]: [34m[1mActivating controller_server[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.363572970] [robot_1.amcl]: createLaserObject[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.371954231] [robot_1.controller_server]: Activating[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.372036238] [robot_1.local_costmap.local_costmap]: Activating[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.372047845] [robot_1.local_costmap.local_costmap]: Checking transform[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.373450829] [robot_1.local_costmap.local_costmap]: start[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.447867454] [robot_2.planner_server]: 
+[component_container_isolated-21] 	planner_server lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.452759033] [robot_2.planner_server]: Creating[0m
+[lifecycle_manager-24] [0m[INFO] [1797258524.474584616] [robot_3.lifecycle_manager]: [34m[1mActivating amcl[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.481995586] [robot_1.bt_navigator]: Action server is inactive. Rejecting the goal.[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.486938406] [robot_3.bt_navigator]: Action server is inactive. Rejecting the goal.[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.487864196] [robot_3.amcl]: Activating[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.487929755] [robot_3.amcl]: initialPoseReceived[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.487984380] [robot_3.amcl]: Setting pose (0.400000): -5.500 -3.600 0.000[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.488404365] [robot_3.amcl]: Creating bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.531273217] [robot_3.amcl]: createLaserObject[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.571717073] [robot_2.global_costmap.global_costmap]: 
+[component_container_isolated-21] 	global_costmap lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.572294723] [robot_2.global_costmap.global_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_2/planner_server' in container '/robot_2/navigation'
+[component_container_isolated-21] [0m[INFO] [1797258524.585189527] [robot_2.navigation]: Load Library: /opt/ros/jazzy/lib/libbehavior_server_core.so[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.587281524] [robot_2.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.587334324] [robot_2.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.588275725] [robot_1.controller_server]: Creating bond (controller_server) to lifecycle manager.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258524.608605139] [robot_3.lifecycle_manager]: Server amcl connected with bond.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258524.608674848] [robot_3.lifecycle_manager]: [34m[1mActivating controller_server[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.613983705] [robot_3.controller_server]: Activating[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.614146698] [robot_3.local_costmap.local_costmap]: Activating[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.614171102] [robot_3.local_costmap.local_costmap]: Checking transform[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.617383369] [robot_3.local_costmap.local_costmap]: start[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.701925668] [robot_2.behavior_server]: 
+[component_container_isolated-21] 	behavior_server lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258524.713033538] [robot_1.lifecycle_manager]: Server controller_server connected with bond.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258524.713117212] [robot_1.lifecycle_manager]: [34m[1mActivating planner_server[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.716458321] [robot_1.planner_server]: Activating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_2/behavior_server' in container '/robot_2/navigation'
+[component_container_isolated-19] [0m[INFO] [1797258524.716962263] [robot_1.global_costmap.global_costmap]: Activating[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.716992597] [robot_1.global_costmap.global_costmap]: Checking transform[0m
+[component_container_isolated-19] [0m[INFO] [1797258524.717035700] [robot_1.global_costmap.global_costmap]: Timed out waiting for transform from robot_1/base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 0.600000 but the earliest data is at time 0.700000, when looking up transform from frame [robot_1/base_footprint] to frame [map][0m
+[component_container_isolated-21] [0m[INFO] [1797258524.731090296] [robot_2.navigation]: Load Library: /opt/ros/jazzy/lib/libbt_navigator_core.so[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.738968574] [robot_2.navigation]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.739024745] [robot_2.navigation]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.824296669] [robot_3.controller_server]: Creating bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.836810628] [robot_2.bt_navigator]: 
+[component_container_isolated-21] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-21] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.841588792] [robot_2.bt_navigator]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/robot_2/bt_navigator' in container '/robot_2/navigation'
+[lifecycle_manager-22] [0m[INFO] [1797258524.905328595] [robot_2.lifecycle_manager]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[lifecycle_manager-22] [0m[INFO] [1797258524.905403952] [robot_2.lifecycle_manager]: [34m[1mConfiguring amcl[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.906815446] [robot_2.amcl]: Configuring[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.906967024] [robot_2.amcl]: initTransforms[0m
+[lifecycle_manager-24] [0m[INFO] [1797258524.946336280] [robot_3.lifecycle_manager]: Server controller_server connected with bond.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258524.946401168] [robot_3.lifecycle_manager]: [34m[1mActivating planner_server[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.947827061] [robot_2.amcl]: initPubSub[0m
+[component_container_isolated-21] [0m[INFO] [1797258524.988367639] [robot_2.amcl]: Subscribed to map topic.[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.951416970] [robot_3.planner_server]: Activating[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.951508292] [robot_3.global_costmap.global_costmap]: Activating[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.951518558] [robot_3.global_costmap.global_costmap]: Checking transform[0m
+[component_container_isolated-23] [0m[INFO] [1797258524.951563580] [robot_3.global_costmap.global_costmap]: Timed out waiting for transform from robot_3/base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 0.800000 but the earliest data is at time 0.900000, when looking up transform from frame [robot_3/base_footprint] to frame [map][0m
+[component_container_isolated-21] [0m[INFO] [1797258525.016133417] [robot_2.amcl]: Received a 328 X 248 map @ 0.050 m/pix[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.020104949] [robot_2.controller_server]: Configuring controller interface[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.020153000] [robot_2.controller_server]: getting progress checker plugins..[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.020779216] [robot_2.controller_server]: getting goal checker plugins..[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.021027211] [robot_2.controller_server]: Controller frequency set to 10.0000Hz[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.021092449] [robot_2.local_costmap.local_costmap]: Configuring[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.019205465] [robot_2.lifecycle_manager]: [34m[1mConfiguring controller_server[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.049491272] [robot_2.local_costmap.local_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.059936662] [robot_2.local_costmap.local_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.072290023] [robot_2.local_costmap.local_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.072362391] [robot_2.local_costmap.local_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.078010585] [robot_2.local_costmap.local_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.169112727] [robot_2.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.169972620] [robot_2.controller_server]: Controller Server has progress_checker  progress checkers available.[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.170846414] [robot_2.controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.172329651] [robot_2.controller_server]: Controller Server has goal_checker  goal checkers available.[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.175905713] [robot_2.controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.179998311] [robot_2.controller_server]: Setting transform_tolerance to 0.300000[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.217890047] [robot_1.global_costmap.global_costmap]: start[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.221396718] [robot_2.controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.225714144] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.226834405] [robot_2.controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.230356286] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.230979957] [robot_2.controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.232290950] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.234073407] [robot_2.controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.236283644] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.237521728] [robot_2.controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.239625923] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.240230014] [robot_2.controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.243066144] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.243264132] [robot_2.controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.243496938] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.243606118] [robot_2.controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.243800267] [robot_2.controller_server]: Critic plugin initialized[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.243821975] [robot_2.controller_server]: Controller Server has FollowPath  controllers available.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.280879919] [robot_2.lifecycle_manager]: [34m[1mConfiguring planner_server[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.281391981] [robot_2.planner_server]: Configuring[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.281451178] [robot_2.global_costmap.global_costmap]: Configuring[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.305241543] [robot_2.global_costmap.global_costmap]: Using plugin "static_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.312904697] [robot_2.global_costmap.global_costmap]: Subscribing to the map topic (/planning_map) with transient local durability[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.319107778] [robot_2.global_costmap.global_costmap]: Initialized plugin "static_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.319208690] [robot_2.global_costmap.global_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.322103397] [robot_2.global_costmap.global_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.334142611] [robot_2.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.334221873] [robot_2.global_costmap.global_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.339386669] [robot_2.global_costmap.global_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.416280044] [robot_2.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.416346507] [robot_2.planner_server]: Configuring plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.417464854] [robot_2.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 328 X 248 at 0.050000 m/pix[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.423753532] [robot_2.planner_server]: Planner Server has GridBased  planners available.[0m
+[component_container_isolated-23] [0m[INFO] [1797258525.452802137] [robot_3.global_costmap.global_costmap]: start[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.466193534] [robot_2.lifecycle_manager]: [34m[1mConfiguring behavior_server[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.466889488] [robot_2.behavior_server]: Configuring[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.484443271] [robot_2.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.487550338] [robot_2.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.490559717] [robot_2.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.501396653] [robot_2.behavior_server]: Configuring spin[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.534686746] [robot_2.behavior_server]: Configuring backup[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.570748833] [robot_2.behavior_server]: Configuring wait[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.593368016] [robot_2.lifecycle_manager]: [34m[1mConfiguring bt_navigator[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.596655763] [robot_2.bt_navigator]: Configuring[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.620309341] [robot_2.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.755299195] [robot_1.bt_navigator]: Action server is inactive. Rejecting the goal.[0m
+[component_container_isolated-23] [0m[INFO] [1797258525.757403252] [robot_3.bt_navigator]: Action server is inactive. Rejecting the goal.[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.773437489] [robot_1.planner_server]: Activating plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.790153711] [robot_1.planner_server]: Creating bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.846914902] [robot_2.bt_navigator]: Action server is inactive. Rejecting the goal.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.849050088] [robot_2.lifecycle_manager]: [34m[1mActivating amcl[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.849827130] [robot_2.amcl]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.849893893] [robot_2.amcl]: initialPoseReceived[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.849945565] [robot_2.amcl]: Setting pose (1.680000): -5.500 -0.600 0.000[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.850370612] [robot_2.amcl]: Creating bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.889232454] [robot_2.amcl]: createLaserObject[0m
+[lifecycle_manager-20] [0m[INFO] [1797258525.910492398] [robot_1.lifecycle_manager]: Server planner_server connected with bond.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258525.910568485] [robot_1.lifecycle_manager]: [34m[1mActivating behavior_server[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.911306632] [robot_1.behavior_server]: Activating[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.911342386] [robot_1.behavior_server]: Activating spin[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.911379073] [robot_1.behavior_server]: Activating backup[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.911390634] [robot_1.behavior_server]: Activating wait[0m
+[component_container_isolated-19] [0m[INFO] [1797258525.911407638] [robot_1.behavior_server]: Creating bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258525.959110708] [robot_3.planner_server]: Activating plugin GridBased of type NavfnPlanner[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.965415198] [robot_2.lifecycle_manager]: Server amcl connected with bond.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258525.965473866] [robot_2.lifecycle_manager]: [34m[1mActivating controller_server[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258525.966068959] [robot_3.planner_server]: Creating bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.969512824] [robot_2.controller_server]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.969628150] [robot_2.local_costmap.local_costmap]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.969642563] [robot_2.local_costmap.local_costmap]: Checking transform[0m
+[component_container_isolated-21] [0m[INFO] [1797258525.969927209] [robot_2.local_costmap.local_costmap]: start[0m
+[lifecycle_manager-20] [0m[INFO] [1797258526.028655582] [robot_1.lifecycle_manager]: Server behavior_server connected with bond.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258526.028719684] [robot_1.lifecycle_manager]: [34m[1mActivating bt_navigator[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258526.029355784] [robot_1.bt_navigator]: Activating[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.119128285] [robot_3.lifecycle_manager]: Server planner_server connected with bond.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.119203853] [robot_3.lifecycle_manager]: [34m[1mActivating behavior_server[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.137682642] [robot_3.behavior_server]: Activating[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.137732784] [robot_3.behavior_server]: Activating spin[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.137764157] [robot_3.behavior_server]: Activating backup[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.137771862] [robot_3.behavior_server]: Activating wait[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.137816994] [robot_3.behavior_server]: Creating bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258526.223097801] [robot_2.controller_server]: Creating bond (controller_server) to lifecycle manager.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.272707784] [robot_3.lifecycle_manager]: Server behavior_server connected with bond.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.272804787] [robot_3.lifecycle_manager]: [34m[1mActivating bt_navigator[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.274864044] [robot_3.bt_navigator]: Activating[0m
+[component_container_isolated-19] [0m[INFO] [1797258526.322387515] [robot_1.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258526.373340978] [robot_2.lifecycle_manager]: Server controller_server connected with bond.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258526.373456925] [robot_2.lifecycle_manager]: [34m[1mActivating planner_server[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258526.376400939] [robot_2.planner_server]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258526.376575595] [robot_2.global_costmap.global_costmap]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258526.376587630] [robot_2.global_costmap.global_costmap]: Checking transform[0m
+[component_container_isolated-21] [0m[INFO] [1797258526.376631061] [robot_2.global_costmap.global_costmap]: Timed out waiting for transform from robot_2/base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 2.080000 but the earliest data is at time 2.200000, when looking up transform from frame [robot_2/base_footprint] to frame [map][0m
+[lifecycle_manager-20] [0m[INFO] [1797258526.437278417] [robot_1.lifecycle_manager]: Server bt_navigator connected with bond.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258526.437372616] [robot_1.lifecycle_manager]: [34m[1mManaged nodes are active[0m[0m[0m
+[lifecycle_manager-20] [0m[INFO] [1797258526.437384288] [robot_1.lifecycle_manager]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.498147959] [robot_3.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.607193358] [robot_3.lifecycle_manager]: Server bt_navigator connected with bond.[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.607244936] [robot_3.lifecycle_manager]: [34m[1mManaged nodes are active[0m[0m[0m
+[lifecycle_manager-24] [0m[INFO] [1797258526.607253025] [robot_3.lifecycle_manager]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258526.876785308] [robot_2.global_costmap.global_costmap]: start[0m
+[component_container_isolated-19] [0m[INFO] [1797258526.877059446] [robot_1.bt_navigator]: Begin navigating from current location (-5.50, 2.40) to (-7.20, 3.00)[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.877454723] [robot_3.bt_navigator]: Begin navigating from current location (-5.50, -3.60) to (-7.20, -3.00)[0m
+[component_container_isolated-23] [0m[INFO] [1797258526.918374396] [robot_3.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-19] [0m[INFO] [1797258526.918651169] [robot_1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-19] [33m[WARN] [1797258526.919184131] [robot_1.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.[0m
+[component_container_isolated-19] [33m[WARN] [1797258526.919222307] [robot_1.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.[0m
+[component_container_isolated-23] [33m[WARN] [1797258526.919225861] [robot_3.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.[0m
+[component_container_isolated-23] [33m[WARN] [1797258526.919243813] [robot_3.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.[0m
+[station_tour-25] [0m[INFO] [1797258526.965680023] [station_tour]: robot_1 -> pickup_1[0m
+[station_tour-25] [0m[INFO] [1797258526.973528007] [station_tour]: robot_3 -> pickup_3[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.078324545] [robot_2.bt_navigator]: Action server is inactive. Rejecting the goal.[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.428965408] [robot_2.planner_server]: Activating plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.436379052] [robot_2.planner_server]: Creating bond (planner_server) to lifecycle manager.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.549565059] [robot_2.lifecycle_manager]: Server planner_server connected with bond.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.549620435] [robot_2.lifecycle_manager]: [34m[1mActivating behavior_server[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.550720105] [robot_2.behavior_server]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.550754276] [robot_2.behavior_server]: Activating spin[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.550787554] [robot_2.behavior_server]: Activating backup[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.550798572] [robot_2.behavior_server]: Activating wait[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.550855123] [robot_2.behavior_server]: Creating bond (behavior_server) to lifecycle manager.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.662783884] [robot_2.lifecycle_manager]: Server behavior_server connected with bond.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.662854258] [robot_2.lifecycle_manager]: [34m[1mActivating bt_navigator[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.664654773] [robot_2.bt_navigator]: Activating[0m
+[component_container_isolated-21] [0m[INFO] [1797258527.854468551] [robot_2.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.965111754] [robot_2.lifecycle_manager]: Server bt_navigator connected with bond.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.965204935] [robot_2.lifecycle_manager]: [34m[1mManaged nodes are active[0m[0m[0m
+[lifecycle_manager-22] [0m[INFO] [1797258527.965215752] [robot_2.lifecycle_manager]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258528.019544154] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258528.019686170] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258528.362293799] [robot_2.bt_navigator]: Begin navigating from current location (-5.50, -0.60) to (-7.20, 0.00)[0m
+[station_tour-25] [0m[INFO] [1797258528.375011746] [station_tour]: robot_2 -> pickup_2[0m
+[component_container_isolated-21] [0m[INFO] [1797258528.404352820] [robot_2.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [33m[WARN] [1797258528.404426353] [robot_2.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.[0m
+[component_container_isolated-21] [33m[WARN] [1797258528.405380698] [robot_2.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.[0m
+[component_container_isolated-23] [0m[INFO] [1797258529.019551196] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258529.019734809] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258529.507460665] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258530.119528226] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258530.119709377] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258530.605729410] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258531.119722000] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258531.121865897] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258531.605703649] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258532.219703861] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258532.220339273] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258532.705681178] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258533.219522651] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258533.220139881] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258533.705707602] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258534.319666617] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258534.320764451] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258534.519750421] [robot_1.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258534.577558618] [robot_1.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258534.588843061] [station_tour]: robot_1 reached pickup_1 after 7.5 s, 0.16 m from the goal[0m
+[component_container_isolated-19] [0m[INFO] [1797258534.629204013] [robot_1.bt_navigator]: Begin navigating from current location (-7.11, 3.07) to (7.20, -3.00)[0m
+[station_tour-25] [0m[INFO] [1797258534.649076635] [station_tour]: robot_1 -> delivery_3[0m
+[component_container_isolated-19] [0m[INFO] [1797258534.670285112] [robot_1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [0m[INFO] [1797258534.705703876] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258535.219585316] [robot_3.controller_server]: Reached the goal![0m
+[component_container_isolated-23] [0m[INFO] [1797258535.260117588] [robot_3.planner_server]: Goal was canceled. Canceling planning action.[0m
+[component_container_isolated-23] [0m[INFO] [1797258535.260207825] [robot_3.planner_server]: [compute_path_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.[0m
+[component_container_isolated-23] [0m[INFO] [1797258535.278070146] [robot_3.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258535.291687615] [station_tour]: robot_3 reached pickup_3 after 8.2 s, 0.17 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258535.444229413] [robot_3.bt_navigator]: Begin navigating from current location (-7.10, -2.97) to (7.20, 3.00)[0m
+[station_tour-25] [0m[INFO] [1797258535.456928303] [station_tour]: robot_3 -> delivery_1[0m
+[component_container_isolated-23] [0m[INFO] [1797258535.485565020] [robot_3.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [0m[INFO] [1797258535.705815725] [robot_2.controller_server]: Reached the goal![0m
+[component_container_isolated-21] [0m[INFO] [1797258535.763604197] [robot_2.bt_navigator]: Goal succeeded[0m
+[component_container_isolated-19] [0m[INFO] [1797258535.770867690] [robot_1.controller_server]: Passing new path to controller.[0m
+[station_tour-25] [0m[INFO] [1797258535.776310856] [station_tour]: robot_2 reached pickup_2 after 7.3 s, 0.17 m from the goal[0m
+[component_container_isolated-21] [0m[INFO] [1797258535.849348949] [robot_2.bt_navigator]: Begin navigating from current location (-7.10, 0.05) to (7.20, 0.00)[0m
+[station_tour-25] [0m[INFO] [1797258535.864522980] [station_tour]: robot_2 -> delivery_2[0m
+[component_container_isolated-21] [0m[INFO] [1797258535.890394081] [robot_2.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [0m[INFO] [1797258535.991083923] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258536.586189647] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258536.870721022] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258536.991153581] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258537.586195985] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258537.870705980] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258537.991390521] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258538.686198664] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258538.970694912] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258539.091053862] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258539.686205573] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258539.970703561] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258540.092412884] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258540.786211487] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258541.070705054] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258541.191637429] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258541.786173035] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258542.070719467] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258542.191065593] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258542.886196160] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258543.170723387] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258543.292519115] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258543.886209415] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258544.170951852] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258544.291190605] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258544.986184989] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258545.270946869] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258545.391096849] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258545.986490918] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258546.271203100] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258546.391073982] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258547.086185907] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258547.381359869] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258547.491207188] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258548.086447168] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258548.370826743] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258548.491064063] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258549.107283727] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258549.370720733] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258549.591653374] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258550.186187392] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258550.470718882] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258550.691065172] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258551.286211311] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258551.470827859] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258551.691055421] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258552.286874359] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258552.570760003] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258552.791080571] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258553.386316590] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258553.570700130] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258553.791139529] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258554.386187017] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258554.670828329] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258554.891066535] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258555.486192835] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258555.671340154] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258555.891144346] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258556.486220223] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258556.770726986] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258556.991272210] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258557.586203762] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258557.771171851] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258557.991455981] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258558.586331327] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258558.870726660] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258559.091163896] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258559.686183322] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258559.870691371] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258560.091091812] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258560.686805918] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258560.970721554] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258561.191103429] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258561.786171779] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258561.970715383] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258562.191081499] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258562.786180501] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258563.070704324] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258563.292655455] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258563.886204917] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258564.070692592] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258564.291089324] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258564.691075958] [robot_2.controller_server]: Reached the goal![0m
+[component_container_isolated-21] [0m[INFO] [1797258564.749749706] [robot_2.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258564.761214697] [station_tour]: robot_2 reached delivery_2 after 27.9 s, 0.11 m from the goal[0m
+[component_container_isolated-21] [0m[INFO] [1797258564.800215261] [robot_2.bt_navigator]: Begin navigating from current location (7.09, -0.01) to (-7.20, 0.00)[0m
+[station_tour-25] [0m[INFO] [1797258564.814654583] [station_tour]: robot_2 -> pickup_2[0m
+[component_container_isolated-21] [0m[INFO] [1797258564.841235103] [robot_2.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-23] [0m[INFO] [1797258564.886193988] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258565.170713014] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258565.942316087] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258565.986196930] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258566.170766853] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258566.941996081] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258566.986183091] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258567.270849591] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258567.286300948] [robot_3.controller_server]: Reached the goal![0m
+[component_container_isolated-23] [0m[INFO] [1797258567.344785794] [robot_3.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258567.357039973] [station_tour]: robot_3 reached delivery_1 after 30.9 s, 0.10 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258567.510036966] [robot_3.bt_navigator]: Begin navigating from current location (7.14, 2.91) to (-7.20, -3.00)[0m
+[station_tour-25] [0m[INFO] [1797258567.522878720] [station_tour]: robot_3 -> pickup_3[0m
+[component_container_isolated-23] [0m[INFO] [1797258567.551702512] [robot_3.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-19] [0m[INFO] [1797258567.971084857] [robot_1.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258568.029576568] [robot_1.bt_navigator]: Goal succeeded[0m
+[component_container_isolated-21] [0m[INFO] [1797258568.043119631] [robot_2.controller_server]: Passing new path to controller.[0m
+[station_tour-25] [0m[INFO] [1797258568.045898094] [station_tour]: robot_1 reached delivery_3 after 32.3 s, 0.14 m from the goal[0m
+[component_container_isolated-19] [0m[INFO] [1797258568.121460090] [robot_1.bt_navigator]: Begin navigating from current location (7.10, -2.94) to (-7.20, 3.00)[0m
+[station_tour-25] [0m[INFO] [1797258568.132999404] [station_tour]: robot_1 -> pickup_1[0m
+[component_container_isolated-19] [0m[INFO] [1797258568.162675516] [robot_1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-23] [0m[INFO] [1797258568.652297083] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258569.041889506] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258569.265444803] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258569.752090671] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258570.141710358] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258570.365824352] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258570.752159491] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258571.141660234] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258571.363056203] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258571.852101238] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258572.241664947] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258572.463351354] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258572.852096586] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258573.243044610] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258573.463072085] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258573.952092941] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258574.344209961] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258574.463083816] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258574.952095534] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258575.341663633] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258575.563056497] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258576.052092549] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258576.441973106] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258576.563041844] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258577.052090609] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258577.441658963] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258577.663057411] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258578.152103410] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258578.541691191] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258578.763057389] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258579.152926169] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258579.541656610] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258579.763068239] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258580.252863605] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258580.641659292] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258580.863045851] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258581.252162856] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258581.641688500] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258581.863049976] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258582.252117154] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258582.641667352] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258582.963972782] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258583.352124165] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258583.741686217] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258583.963120675] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258584.352119869] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258584.841656989] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258585.063407783] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258585.352106182] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258585.841654225] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258586.063180580] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258586.452128036] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258586.941766228] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258587.163053721] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258587.552104676] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258587.941755128] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258588.163068088] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258588.552094721] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258589.041669953] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258589.263059030] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258589.552082764] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258590.041671950] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258590.263135088] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258590.652084242] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258591.141664749] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258591.363721679] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258591.542659319] [robot_2.controller_server]: Reached the goal![0m
+[component_container_isolated-21] [0m[INFO] [1797258591.600789316] [robot_2.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258591.611458045] [station_tour]: robot_2 reached pickup_2 after 26.3 s, 0.16 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258591.652107202] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258591.737028427] [robot_2.bt_navigator]: Begin navigating from current location (-7.10, 0.06) to (7.20, 3.00)[0m
+[station_tour-25] [0m[INFO] [1797258591.748886496] [station_tour]: robot_2 -> delivery_1[0m
+[component_container_isolated-21] [0m[INFO] [1797258591.777836824] [robot_2.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-19] [0m[INFO] [1797258592.363048666] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258592.754503115] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258592.878242651] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258593.463077982] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258593.752098028] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258593.978204476] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258594.463071328] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258594.852114324] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258594.978345115] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258595.563056196] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258595.852096914] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258596.078153663] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258596.563048053] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258596.952103714] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258597.078206883] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258597.663094582] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258597.952087774] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258598.178157092] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258598.663523722] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258598.863131522] [robot_1.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258598.921999436] [robot_1.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258598.929288256] [station_tour]: robot_1 reached pickup_1 after 30.3 s, 0.15 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258598.952122539] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258598.990147696] [robot_1.bt_navigator]: Begin navigating from current location (-7.12, 2.93) to (7.20, 0.00)[0m
+[station_tour-25] [0m[INFO] [1797258599.001263575] [station_tour]: robot_1 -> delivery_2[0m
+[component_container_isolated-19] [0m[INFO] [1797258599.031317113] [robot_1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [0m[INFO] [1797258599.178173059] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258599.852230633] [robot_3.controller_server]: Reached the goal![0m
+[component_container_isolated-23] [0m[INFO] [1797258599.911114331] [robot_3.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258599.924401042] [station_tour]: robot_3 reached pickup_3 after 31.9 s, 0.15 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258599.989164691] [robot_3.bt_navigator]: Begin navigating from current location (-7.10, -3.04) to (7.20, -3.00)[0m
+[station_tour-25] [0m[INFO] [1797258599.998205486] [station_tour]: robot_3 -> delivery_3[0m
+[component_container_isolated-23] [0m[INFO] [1797258600.030462930] [robot_3.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-19] [0m[INFO] [1797258600.131756759] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258600.278170398] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258601.131128970] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258601.131772492] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258601.278166007] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258602.231035893] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258602.231740551] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258602.378159974] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258603.231029436] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258603.231771902] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258603.380647526] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258604.331738478] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258604.331885726] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258604.478167751] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258605.331052626] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258605.331779621] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258605.481267563] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258606.431030350] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258606.431764661] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258606.578161017] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258607.431030810] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258607.431748929] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258607.578503999] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258608.431752055] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258608.531031908] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258608.678283998] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258609.531022132] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258609.531774673] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258609.678713611] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258610.631596141] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258610.631828765] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258610.778195515] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258611.631049730] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258611.631756719] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258611.778254632] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258612.631758176] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258612.731047888] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258612.878160634] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258613.731015952] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258613.731802074] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258613.878188956] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258614.831059830] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258614.831762065] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258614.878164149] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258615.831104254] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258615.831759947] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258615.978153862] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258616.931027427] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258616.931758584] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258616.978948184] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258617.578209675] [robot_2.controller_server]: Reached the goal![0m
+[component_container_isolated-21] [0m[INFO] [1797258617.637594929] [robot_2.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258617.648137654] [station_tour]: robot_2 reached delivery_1 after 25.7 s, 0.10 m from the goal[0m
+[component_container_isolated-21] [0m[INFO] [1797258617.709349867] [robot_2.bt_navigator]: Begin navigating from current location (7.11, 2.94) to (-7.20, -3.00)[0m
+[station_tour-25] [0m[INFO] [1797258617.720930320] [station_tour]: robot_2 -> pickup_3[0m
+[component_container_isolated-21] [0m[INFO] [1797258617.751707505] [robot_2.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-23] [0m[INFO] [1797258617.931029419] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258617.933992954] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258618.852090403] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258619.031052709] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258619.031764214] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258619.952084303] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258620.031779806] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258620.031816483] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258620.952083255] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258621.131027981] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258621.131760489] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258622.052096437] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258622.131032567] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258622.131764600] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258623.052110746] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258623.231018301] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258623.231771252] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258624.152096346] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258624.231019097] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258624.231822037] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258625.152493674] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258625.231028690] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258625.331752220] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258626.252149065] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258626.331068089] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258626.331603926] [robot_3.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258626.331771138] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258626.409917867] [robot_3.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258626.419106471] [station_tour]: robot_3 reached delivery_3 after 26.1 s, 0.14 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258626.563733628] [robot_3.bt_navigator]: Begin navigating from current location (7.11, -2.93) to (-7.20, 0.00)[0m
+[station_tour-25] [0m[INFO] [1797258626.572144031] [station_tour]: robot_3 -> pickup_2[0m
+[component_container_isolated-23] [0m[INFO] [1797258626.605816223] [robot_3.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [0m[INFO] [1797258627.252086269] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258627.431748663] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258627.706243233] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258628.352282960] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258628.431775112] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258628.706220555] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258628.733529983] [robot_1.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258628.790601685] [robot_1.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258628.801778978] [station_tour]: robot_1 reached delivery_2 after 29.3 s, 0.11 m from the goal[0m
+[component_container_isolated-19] [0m[INFO] [1797258628.931906085] [robot_1.bt_navigator]: Begin navigating from current location (7.12, -0.08) to (-7.20, 3.00)[0m
+[station_tour-25] [0m[INFO] [1797258628.965544967] [station_tour]: robot_1 -> pickup_1[0m
+[component_container_isolated-19] [0m[INFO] [1797258628.973815690] [robot_1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-21] [0m[INFO] [1797258629.352135039] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258629.806204756] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258630.074324164] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258630.452084540] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258630.806500965] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258631.175737410] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258631.452468866] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258631.911961158] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258632.174200203] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258632.552098647] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258632.906217409] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258633.274222743] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258633.552094417] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258634.006220829] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258634.274215759] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258634.652085321] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258635.006203229] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258635.374226000] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258635.652117933] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258636.106203634] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258636.374746843] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258636.752103276] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258637.106952621] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258637.474210602] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258637.752114520] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258638.206487457] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258638.474209896] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258638.852185331] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258639.206229664] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258639.574185534] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258639.852084546] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258640.306235913] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258640.574228080] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258640.952120863] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258641.306215805] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258641.674207674] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258641.952103112] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258642.406232105] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258642.674224706] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258643.052095337] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258643.406545716] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258643.774205319] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258644.052096144] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258644.506218067] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258644.774214790] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258645.152087377] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258645.506248508] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258645.874422289] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258646.152109077] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258646.606214280] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258646.874331571] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258647.252101224] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258647.606235204] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258647.974417065] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258648.252162852] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258648.706221595] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258648.852197824] [robot_2.controller_server]: Reached the goal![0m
+[component_container_isolated-21] [0m[INFO] [1797258648.910071885] [robot_2.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258648.921130433] [station_tour]: robot_2 reached pickup_3 after 30.0 s, 0.17 m from the goal[0m
+[component_container_isolated-21] [0m[INFO] [1797258648.939186227] [robot_2.bt_navigator]: Begin navigating from current location (-7.13, -2.93) to (7.20, -3.00)[0m
+[station_tour-25] [0m[INFO] [1797258648.956906661] [station_tour]: robot_2 -> delivery_3[0m
+[component_container_isolated-19] [0m[INFO] [1797258648.974562697] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258648.979938542] [robot_2.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-23] [0m[INFO] [1797258649.706221603] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258650.074247253] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258650.080321850] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258650.806210599] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258651.074234042] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258651.180309861] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258651.806263446] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258652.175329314] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258652.182674134] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258652.906212810] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258653.174207450] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258653.280313428] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258653.909288699] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258653.910084355] [robot_3.controller_server]: Reached the goal![0m
+[component_container_isolated-23] [0m[INFO] [1797258653.984207665] [robot_3.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258654.001413613] [station_tour]: robot_3 reached pickup_2 after 26.3 s, 0.15 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258654.064297657] [robot_3.bt_navigator]: Begin navigating from current location (-7.10, -0.05) to (7.20, 0.00)[0m
+[station_tour-25] [0m[INFO] [1797258654.075429538] [station_tour]: robot_3 -> delivery_2[0m
+[component_container_isolated-23] [0m[INFO] [1797258654.105040322] [robot_3.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-19] [0m[INFO] [1797258654.274218054] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258654.280334225] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258655.205270073] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258655.274285255] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258655.380312408] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258656.305257412] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258656.374318582] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258656.380379952] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258657.305255873] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258657.374253044] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258657.480322945] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258657.774627384] [robot_1.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258657.832382710] [robot_1.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258657.840825491] [station_tour]: robot_1 reached pickup_1 after 27.8 s, 0.15 m from the goal[0m
+[component_container_isolated-19] [0m[INFO] [1797258657.870615245] [robot_1.bt_navigator]: Begin navigating from current location (-7.11, 2.93) to (7.20, 3.00)[0m
+[station_tour-25] [0m[INFO] [1797258657.888180033] [station_tour]: robot_1 -> delivery_1[0m
+[component_container_isolated-19] [0m[INFO] [1797258657.911739304] [robot_1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-23] [0m[INFO] [1797258658.407382207] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258658.480305035] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258659.012345923] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258659.405255891] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258659.480303514] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258660.113231246] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258660.505320284] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258660.580329150] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258661.112336637] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258661.505513613] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258661.580321110] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258662.212491094] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258662.605262354] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258662.680342658] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258663.212338805] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258663.605373831] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258663.680320374] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258664.312332071] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258664.705274460] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258664.780322121] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258665.312326748] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258665.705423688] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258665.880328278] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258666.412323197] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258666.805266956] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258666.880317879] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258667.413100588] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258667.805390122] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258667.980348669] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258668.512357670] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258668.905274535] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258668.980947555] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258669.512353320] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258669.905270571] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258670.080458564] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258670.612369659] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258671.005280717] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258671.080507518] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258671.612333275] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258672.005281093] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258672.181353471] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258672.712336111] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258673.005322490] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258673.180319138] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258673.712536071] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258674.106344290] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258674.280347861] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258674.812328248] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258675.105274423] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258675.280400723] [robot_2.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258675.812332401] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-21] [0m[INFO] [1797258675.880481882] [robot_2.controller_server]: Reached the goal![0m
+[component_container_isolated-21] [0m[INFO] [1797258675.919741972] [robot_2.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258675.932745512] [station_tour]: robot_2 reached delivery_3 after 26.2 s, 0.09 m from the goal[0m
+[component_container_isolated-23] [0m[INFO] [1797258676.205656522] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258676.912491368] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258677.205272420] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258677.912352385] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258678.305364781] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258678.912558601] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258679.305265787] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258680.012405507] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258680.405256233] [robot_3.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-23] [0m[INFO] [1797258680.805323443] [robot_3.controller_server]: Reached the goal![0m
+[component_container_isolated-23] [0m[INFO] [1797258680.867022853] [robot_3.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258680.874086772] [station_tour]: robot_3 reached delivery_2 after 26.1 s, 0.10 m from the goal[0m
+[component_container_isolated-19] [0m[INFO] [1797258681.112348548] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258682.112328954] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258683.212344646] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258684.212737633] [robot_1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-19] [0m[INFO] [1797258684.312336151] [robot_1.controller_server]: Reached the goal![0m
+[component_container_isolated-19] [0m[INFO] [1797258684.371130725] [robot_1.bt_navigator]: Goal succeeded[0m
+[station_tour-25] [0m[INFO] [1797258684.378288058] [station_tour]: robot_1 reached delivery_1 after 26.0 s, 0.11 m from the goal[0m
+[station_tour-25] [0m[INFO] [1797258684.558396153] [station_tour]: 18 of 18 goals reached in 154 s, 0 collisions, 0 near misses[0m
+[INFO] [station_tour-25]: process has finished cleanly [pid 2420]
+[INFO] [lifecycle_manager-24]: sending signal 'SIGINT' to process[lifecycle_manager-24]
+[INFO] [component_container_isolated-23]: sending signal 'SIGINT' to process[component_container_isolated-23]
+[INFO] [lifecycle_manager-22]: sending signal 'SIGINT' to process[lifecycle_manager-22]
+[INFO] [component_container_isolated-21]: sending signal 'SIGINT' to process[component_container_isolated-21]
+[INFO] [lifecycle_manager-20]: sending signal 'SIGINT' to process[lifecycle_manager-20]
+[INFO] [component_container_isolated-19]: sending signal 'SIGINT' to process[component_container_isolated-19]
+[INFO] [lifecycle_manager-18]: sending signal 'SIGINT' to process[lifecycle_manager-18]
+[INFO] [map_server-17]: sending signal 'SIGINT' to process[map_server-17]
+[INFO] [map_server-16]: sending signal 'SIGINT' to process[map_server-16]
+[INFO] [velocity_gate_node-15]: sending signal 'SIGINT' to process[velocity_gate_node-15]
+[INFO] [parameter_bridge-13]: sending signal 'SIGINT' to process[parameter_bridge-13]
+[INFO] [robot_state_publisher-12]: sending signal 'SIGINT' to process[robot_state_publisher-12]
+[INFO] [velocity_gate_node-11]: sending signal 'SIGINT' to process[velocity_gate_node-11]
+[INFO] [parameter_bridge-9]: sending signal 'SIGINT' to process[parameter_bridge-9]
+[INFO] [robot_state_publisher-8]: sending signal 'SIGINT' to process[robot_state_publisher-8]
+[INFO] [velocity_gate_node-7]: sending signal 'SIGINT' to process[velocity_gate_node-7]
+[INFO] [parameter_bridge-5]: sending signal 'SIGINT' to process[parameter_bridge-5]
+[INFO] [robot_state_publisher-4]: sending signal 'SIGINT' to process[robot_state_publisher-4]
+[INFO] [tf_aggregator-3]: sending signal 'SIGINT' to process[tf_aggregator-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[lifecycle_manager-24] [0m[INFO] [1797258685.033388828] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-24] [0m[INFO] [1797258685.033529877] [robot_3.lifecycle_manager]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager)[0m
+[lifecycle_manager-24] [0m[INFO] [1797258685.033596638] [robot_3.lifecycle_manager]: [34m[1mTerminating bond timer...[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.036458980] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.036532123] [robot_3.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.036795839] [robot_3.amcl]: Deactivating[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.036834287] [robot_3.amcl]: Destroying bond (amcl) to lifecycle manager.[0m
+[lifecycle_manager-22] [0m[INFO] [1797258685.043670995] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-22] [0m[INFO] [1797258685.043773628] [robot_2.lifecycle_manager]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager)[0m
+[lifecycle_manager-22] [0m[INFO] [1797258685.043833500] [robot_2.lifecycle_manager]: [34m[1mTerminating bond timer...[0m[0m[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.047500818] [robot_3.amcl]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.050581143] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.050665364] [robot_2.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.050780148] [robot_2.amcl]: Deactivating[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.050814555] [robot_2.amcl]: Destroying bond (amcl) to lifecycle manager.[0m
+[lifecycle_manager-20] [0m[INFO] [1797258685.069740924] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-20] [0m[INFO] [1797258685.069952354] [robot_1.lifecycle_manager]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager)[0m
+[lifecycle_manager-20] [0m[INFO] [1797258685.070023217] [robot_1.lifecycle_manager]: [34m[1mTerminating bond timer...[0m[0m[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.070650814] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.070722678] [robot_1.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.070821134] [robot_1.amcl]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.070855665] [robot_1.amcl]: Destroying bond (amcl) to lifecycle manager.[0m
+[lifecycle_manager-18] [0m[INFO] [1797258685.085385665] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258685.085494222] [lifecycle_manager_maps]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_maps)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258685.085533119] [lifecycle_manager_maps]: [34m[1mTerminating bond timer...[0m[0m[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.091182272] [robot_2.amcl]: Cleaning up[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.091247725] [robot_1.amcl]: Cleaning up[0m
+[map_server-17] [0m[INFO] [1797258685.091643519] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[map_server-17] [0m[INFO] [1797258685.091841674] [planning_map_server]: Running Nav2 LifecycleNode rcl preshutdown (planning_map_server)[0m
+[map_server-17] [0m[INFO] [1797258685.091913305] [planning_map_server]: Deactivating[0m
+[map_server-17] [0m[INFO] [1797258685.091936226] [planning_map_server]: Destroying bond (planning_map_server) to lifecycle manager.[0m
+[map_server-16] [0m[INFO] [1797258685.102263031] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[map_server-16] [0m[INFO] [1797258685.102510697] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)[0m
+[map_server-16] [0m[INFO] [1797258685.102611167] [map_server]: Deactivating[0m
+[map_server-16] [0m[INFO] [1797258685.102627661] [map_server]: Destroying bond (map_server) to lifecycle manager.[0m
+[map_server-17] [0m[INFO] [1797258685.104414709] [planning_map_server]: Cleaning up[0m
+[map_server-17] [0m[INFO] [1797258685.104468144] [planning_map_server]: Destroying bond (planning_map_server) to lifecycle manager.[0m
+[map_server-16] [0m[INFO] [1797258685.113440438] [map_server]: Cleaning up[0m
+[map_server-16] [0m[INFO] [1797258685.113510635] [map_server]: Destroying bond (map_server) to lifecycle manager.[0m
+[velocity_gate_node-15] [0m[INFO] [1797258685.116851383] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[parameter_bridge-13] [0m[INFO] [1797258685.123983732] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.127328308] [robot_3.amcl]: Destroying bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.127367708] [robot_3.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.127391249] [robot_3.controller_server]: Deactivating[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.127442472] [robot_3.local_costmap.local_costmap]: Deactivating[0m
+[robot_state_publisher-12] [0m[INFO] [1797258685.139415641] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[INFO] [parameter_bridge-13]: process has finished cleanly [pid 2382]
+[velocity_gate_node-11] [0m[INFO] [1797258685.148778729] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-18] [0m[INFO] [1797258685.151779572] [lifecycle_manager_maps]: Destroying lifecycle_manager_maps[0m
+[map_server-17] [0m[INFO] [1797258685.151940889] [planning_map_server]: Destroying[0m
+[map_server-16] [0m[INFO] [1797258685.157821515] [map_server]: Destroying[0m
+[parameter_bridge-9] [0m[INFO] [1797258685.161420486] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[INFO] [parameter_bridge-9]: process has finished cleanly [pid 2374]
+[robot_state_publisher-8] [0m[INFO] [1797258685.169910412] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[velocity_gate_node-7] [0m[INFO] [1797258685.181200163] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[parameter_bridge-5] [0m[INFO] [1797258685.193386576] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-24] [0m[INFO] [1797258685.212622646] [robot_3.lifecycle_manager]: Destroying lifecycle_manager[0m
+[robot_state_publisher-4] [0m[INFO] [1797258685.215182733] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.223499307] [robot_3.controller_server]: Destroying bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.226921321] [robot_2.amcl]: Destroying bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.226976582] [robot_2.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.227000378] [robot_2.controller_server]: Deactivating[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.227160025] [robot_2.local_costmap.local_costmap]: Deactivating[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.234636857] [robot_3.controller_server]: Cleaning up[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.236328464] [robot_3.local_costmap.local_costmap]: Cleaning up[0m
+[parameter_bridge-2] [0m[INFO] [1797258685.238372470] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[lifecycle_manager-22] [0m[INFO] [1797258685.295497990] [robot_2.lifecycle_manager]: Destroying lifecycle_manager[0m
+[INFO] [robot_state_publisher-12]: process has finished cleanly [pid 2377]
+[component_container_isolated-21] [0m[INFO] [1797258685.370893594] [robot_2.controller_server]: Destroying bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.381163295] [robot_2.controller_server]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.383292010] [robot_2.local_costmap.local_costmap]: Cleaning up[0m
+[INFO] [parameter_bridge-5]: process has finished cleanly [pid 2370]
+[lifecycle_manager-20] [0m[INFO] [1797258685.389897223] [robot_1.lifecycle_manager]: Destroying lifecycle_manager[0m
+[INFO] [velocity_gate_node-15]: process has finished cleanly [pid 2386]
+[INFO] [velocity_gate_node-11]: process has finished cleanly [pid 2376]
+[INFO] [lifecycle_manager-18]: process has finished cleanly [pid 2391]
+[INFO] [map_server-17]: process has finished cleanly [pid 2390]
+[INFO] [lifecycle_manager-24]: process has finished cleanly [pid 2419]
+[INFO] [map_server-16]: process has finished cleanly [pid 2389]
+[component_container_isolated-19] [0m[INFO] [1797258685.426568373] [robot_1.amcl]: Destroying bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.426633710] [robot_1.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.426658780] [robot_1.controller_server]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.426749164] [robot_1.local_costmap.local_costmap]: Deactivating[0m
+[INFO] [robot_state_publisher-8]: process has finished cleanly [pid 2373]
+[INFO] [velocity_gate_node-7]: process has finished cleanly [pid 2372]
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 2369]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 2367]
+[INFO] [lifecycle_manager-22]: process has finished cleanly [pid 2408]
+[INFO] [gazebo-1]: process has finished cleanly [pid 2366]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): Cannot shutdown a ROS adapter that is not running
+[INFO] [lifecycle_manager-20]: process has finished cleanly [pid 2394]
+[INFO] [tf_aggregator-3]: process has finished cleanly [pid 2368]
+[component_container_isolated-19] [0m[INFO] [1797258685.574246896] [robot_1.controller_server]: Destroying bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.582170555] [robot_3.controller_server]: Destroying bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.582235206] [robot_3.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.582277003] [robot_3.planner_server]: Deactivating[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.582324274] [robot_3.global_costmap.global_costmap]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.584506209] [robot_1.controller_server]: Cleaning up[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.585370665] [robot_1.local_costmap.local_costmap]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.597422814] [robot_2.controller_server]: Destroying bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.597498531] [robot_2.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.597530728] [robot_2.planner_server]: Deactivating[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.597612045] [robot_2.global_costmap.global_costmap]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.689370476] [robot_1.controller_server]: Destroying bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.689450072] [robot_1.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.689494981] [robot_1.planner_server]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.689533123] [robot_1.global_costmap.global_costmap]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.718738479] [robot_1.planner_server]: Deactivating plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.718941125] [robot_1.planner_server]: Destroying bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.729271252] [robot_1.planner_server]: Cleaning up[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.766632296] [robot_1.global_costmap.global_costmap]: Cleaning up[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.792207506] [robot_1.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.792523714] [robot_1.planner_server]: Destroying plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.870316324] [robot_1.planner_server]: Destroying bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.870361486] [robot_1.behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.870398490] [robot_1.behavior_server]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.870465355] [robot_1.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.877656396] [robot_2.planner_server]: Deactivating plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.877750382] [robot_2.planner_server]: Destroying bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.880744667] [robot_1.behavior_server]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.888042737] [robot_2.planner_server]: Cleaning up[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.888459813] [robot_1.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.888504090] [robot_1.bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.888522665] [robot_1.bt_navigator]: Deactivating[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.888555548] [robot_1.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258685.898753716] [robot_1.bt_navigator]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.937404558] [robot_2.global_costmap.global_costmap]: Cleaning up[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.953107649] [robot_3.planner_server]: Deactivating plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.953205790] [robot_3.planner_server]: Destroying bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258685.963461835] [robot_3.planner_server]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.970658575] [robot_2.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258685.971314040] [robot_2.planner_server]: Destroying plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.026277899] [robot_3.global_costmap.global_costmap]: Cleaning up[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.068683075] [robot_3.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.069086641] [robot_3.planner_server]: Destroying plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.109642936] [robot_2.planner_server]: Destroying bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.109717490] [robot_2.behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.109750347] [robot_2.behavior_server]: Deactivating[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.109850930] [robot_2.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.120036600] [robot_2.behavior_server]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.130537861] [robot_2.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.130599529] [robot_2.bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.130641140] [robot_2.bt_navigator]: Deactivating[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.130673243] [robot_2.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258686.132224823] [robot_1.bt_navigator]: Completed Cleaning up[0m
+[component_container_isolated-19] [0m[INFO] [1797258686.132276952] [robot_1.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.140828940] [robot_2.bt_navigator]: Cleaning up[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.184055244] [robot_3.planner_server]: Destroying bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.184140928] [robot_3.behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.184195115] [robot_3.behavior_server]: Deactivating[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.184266281] [robot_3.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.194455751] [robot_3.behavior_server]: Cleaning up[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.204770728] [robot_3.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.204835437] [robot_3.bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.204862256] [robot_3.bt_navigator]: Deactivating[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.204909512] [robot_3.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.215105287] [robot_3.bt_navigator]: Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.372909384] [robot_2.bt_navigator]: Completed Cleaning up[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.373018223] [robot_2.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258686.413966964] [robot_1.bt_navigator]: Destroying[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.456010162] [robot_3.bt_navigator]: Completed Cleaning up[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.456168716] [robot_3.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-19] [0m[INFO] [1797258686.495614304] [robot_1.behavior_server]: Destroying[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.642953345] [robot_2.bt_navigator]: Destroying[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.753208724] [robot_3.bt_navigator]: Destroying[0m
+[component_container_isolated-21] [0m[INFO] [1797258686.795633177] [robot_2.behavior_server]: Destroying[0m
+[component_container_isolated-23] [0m[INFO] [1797258686.869997615] [robot_3.behavior_server]: Destroying[0m
+[ERROR] [component_container_isolated-19]: process has died [pid 2393, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args -r __node:=navigation -r __ns:=/robot_1 --params-file /tmp/aether_0bp31udm/robot_1_navigation.yaml -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_request'].
+[ERROR] [component_container_isolated-21]: process has died [pid 2401, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args -r __node:=navigation -r __ns:=/robot_2 --params-file /tmp/aether_cxs0lwue/robot_2_navigation.yaml -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_request'].
+[ERROR] [component_container_isolated-23]: process[component_container_isolated-23] failed to terminate '3' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [component_container_isolated-23]: sending signal 'SIGTERM' to process[component_container_isolated-23]
+[ERROR] [component_container_isolated-23]: process has died [pid 2409, exit code -11, cmd '/opt/ros/jazzy/lib/rclcpp_components/component_container_isolated --ros-args -r __node:=navigation -r __ns:=/robot_3 --params-file /tmp/aether_fpr2hici/robot_3_navigation.yaml -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_request'].
