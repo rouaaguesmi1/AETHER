@@ -1,0 +1,179 @@
+<?xml version="1.0"?>
+<!--
+  AETHER warehouse robot: differential drive, two casters, LiDAR and IMU.
+
+  Links and joints are named without a prefix. robot_state_publisher adds the
+  robot's name to every TF frame (frame_prefix), and the Gazebo plugins in
+  gazebo.xacro use the same prefixed names.
+
+  Visuals and collisions are left unnamed on purpose. If they have names,
+  Gazebo's URDF converter silently ignores the friction and LiDAR settings that
+  gazebo.xacro attaches to their links.
+-->
+<robot name="aether_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Robot name: used for Gazebo topics and frame names. -->
+  <xacro:arg name="name" default="robot"/>
+  <!-- Unique number from 0 to 27: selects the visibility bit that hides this
+       robot's body from its own LiDAR. -->
+  <xacro:arg name="index" default="0"/>
+  <xacro:arg name="color" default="0.10 0.45 0.80"/>
+
+  <!-- Dimensions in metres, masses in kilograms. -->
+  <xacro:property name="chassis_length" value="0.50"/>
+  <xacro:property name="chassis_width" value="0.34"/>
+  <xacro:property name="chassis_height" value="0.20"/>
+  <xacro:property name="chassis_mass" value="25.0"/>
+  <xacro:property name="ground_clearance" value="0.05"/>
+
+  <xacro:property name="wheel_radius" value="0.08"/>
+  <xacro:property name="wheel_width" value="0.04"/>
+  <xacro:property name="wheel_separation" value="0.40"/>
+  <xacro:property name="wheel_mass" value="1.0"/>
+  <!-- Width of the part of the wheel that touches the floor. The physics engine
+       puts a cylinder's contact at its edge, so a wide one would shorten the
+       effective wheel separation and make odometry misjudge every turn. -->
+  <xacro:property name="wheel_contact_width" value="0.001"/>
+
+  <!-- The casters clear the floor by 1 mm so the drive wheels always carry load. -->
+  <xacro:property name="caster_radius" value="0.030"/>
+  <xacro:property name="caster_offset" value="0.19"/>
+  <xacro:property name="caster_clearance" value="0.001"/>
+  <xacro:property name="caster_mass" value="0.2"/>
+
+  <!-- Height of the scan plane above the floor: low enough to hit other robots. -->
+  <xacro:property name="scan_height" value="0.15"/>
+
+  <xacro:include filename="$(find aether_description)/urdf/gazebo.xacro"/>
+
+  <material name="body"><color rgba="$(arg color) 1.0"/></material>
+  <material name="dark"><color rgba="0.08 0.08 0.09 1.0"/></material>
+  <material name="deck"><color rgba="0.75 0.77 0.80 1.0"/></material>
+
+  <xacro:macro name="box_inertia" params="mass x y z">
+    <inertia ixx="${mass * (y * y + z * z) / 12}" ixy="0" ixz="0"
+             iyy="${mass * (x * x + z * z) / 12}" iyz="0"
+             izz="${mass * (x * x + y * y) / 12}"/>
+  </xacro:macro>
+
+  <!-- base_footprint: the point on the floor midway between the drive wheels. -->
+  <link name="base_footprint"/>
+
+  <!-- base_link: the midpoint of the wheel axle. -->
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 ${wheel_radius}"/>
+  </joint>
+
+  <xacro:property name="chassis_z" value="${ground_clearance + chassis_height / 2 - wheel_radius}"/>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 ${chassis_z}"/>
+      <mass value="${chassis_mass}"/>
+      <xacro:box_inertia mass="${chassis_mass}" x="${chassis_length}" y="${chassis_width}" z="${chassis_height}"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 ${chassis_z}"/>
+      <geometry><box size="${chassis_length} ${chassis_width} ${chassis_height}"/></geometry>
+      <material name="body"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 ${chassis_z + chassis_height / 2 + 0.01}"/>
+      <geometry><box size="${chassis_length - 0.04} ${chassis_width - 0.04} 0.02"/></geometry>
+      <material name="deck"/>
+    </visual>
+    <!-- A dark strip marks the front. -->
+    <visual>
+      <origin xyz="${chassis_length / 2 - 0.05} 0 ${chassis_z + chassis_height / 2 + 0.022}"/>
+      <geometry><box size="0.04 ${chassis_width - 0.08} 0.006"/></geometry>
+      <material name="dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${chassis_z}"/>
+      <geometry><box size="${chassis_length} ${chassis_width} ${chassis_height}"/></geometry>
+    </collision>
+  </link>
+
+  <xacro:macro name="wheel" params="side sign">
+    <link name="${side}_wheel_link">
+      <inertial>
+        <origin rpy="${pi / 2} 0 0"/>
+        <mass value="${wheel_mass}"/>
+        <inertia ixx="${wheel_mass * (3 * wheel_radius * wheel_radius + wheel_width * wheel_width) / 12}"
+                 ixy="0" ixz="0"
+                 iyy="${wheel_mass * (3 * wheel_radius * wheel_radius + wheel_width * wheel_width) / 12}"
+                 iyz="0"
+                 izz="${wheel_mass * wheel_radius * wheel_radius / 2}"/>
+      </inertial>
+      <visual>
+        <origin rpy="${pi / 2} 0 0"/>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_width}"/></geometry>
+        <material name="dark"/>
+      </visual>
+      <collision>
+        <origin rpy="${pi / 2} 0 0"/>
+        <geometry><cylinder radius="${wheel_radius}" length="${wheel_contact_width}"/></geometry>
+      </collision>
+    </link>
+    <joint name="${side}_wheel_joint" type="continuous">
+      <parent link="base_link"/>
+      <child link="${side}_wheel_link"/>
+      <origin xyz="0 ${sign * wheel_separation / 2} 0"/>
+      <axis xyz="0 1 0"/>
+    </joint>
+    <xacro:gazebo_wheel link="${side}_wheel_link"/>
+  </xacro:macro>
+  <xacro:wheel side="left" sign="1"/>
+  <xacro:wheel side="right" sign="-1"/>
+
+  <xacro:macro name="caster" params="position sign">
+    <link name="${position}_caster_link">
+      <inertial>
+        <mass value="${caster_mass}"/>
+        <inertia ixx="${0.4 * caster_mass * caster_radius * caster_radius}" ixy="0" ixz="0"
+                 iyy="${0.4 * caster_mass * caster_radius * caster_radius}" iyz="0"
+                 izz="${0.4 * caster_mass * caster_radius * caster_radius}"/>
+      </inertial>
+      <visual>
+        <geometry><sphere radius="${caster_radius}"/></geometry>
+        <material name="dark"/>
+      </visual>
+      <collision>
+        <geometry><sphere radius="${caster_radius}"/></geometry>
+      </collision>
+    </link>
+    <joint name="${position}_caster_joint" type="fixed">
+      <parent link="base_link"/>
+      <child link="${position}_caster_link"/>
+      <origin xyz="${sign * caster_offset} 0 ${caster_radius + caster_clearance - wheel_radius}"/>
+    </joint>
+    <xacro:gazebo_caster link="${position}_caster_link"/>
+  </xacro:macro>
+  <xacro:caster position="front" sign="1"/>
+  <xacro:caster position="rear" sign="-1"/>
+
+  <!--
+    The LiDAR stands for the merged, self-filtered output of the two corner
+    safety scanners that warehouse robots usually carry. It is one 360 degree
+    scan from the robot's centre that does not see the robot's own body.
+  -->
+  <link name="lidar_link"/>
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="lidar_link"/>
+    <origin xyz="0 0 ${scan_height - wheel_radius}"/>
+  </joint>
+
+  <link name="imu_link"/>
+  <joint name="imu_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="imu_link"/>
+    <origin xyz="0 0 ${chassis_z}"/>
+  </joint>
+
+  <xacro:gazebo_base link="base_link"/>
+  <xacro:gazebo_lidar link="lidar_link"/>
+  <xacro:gazebo_imu link="imu_link"/>
+  <xacro:gazebo_drive/>
+</robot>

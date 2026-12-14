@@ -180,8 +180,8 @@ AETHER/
 ├── aether_ws/src/             ROS 2 workspace
 │   ├── aether_core/           ROS-free library and scenario files   built
 │   ├── aether_description/    robot model                           built
-│   ├── aether_simulation/     world generator, spawning, TF merge   built
-│   ├── aether_bringup/        top-level launch, RViz, demo motion   built
+│   ├── aether_simulation/     world generator, robot spawning      built
+│   ├── aether_bringup/        top-level launch, RViz, TF merge     built
 │   ├── aether_interfaces/     messages, services, actions           M3
 │   ├── aether_navigation/     Nav2 configuration                    M2
 │   ├── aether_safety/         velocity gate (C++)                   M2

@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the environment image
+        run: docker compose build
+
+      - name: Verify the environment
+        run: docker compose run --rm sim bash /aether/scripts/verify_environment.sh
+
+      - name: Build the workspace
+        run: docker compose run --rm sim colcon build
+
+      - name: Run unit and simulation tests
+        run: >
+          docker compose run --rm sim bash -c
+          "colcon test --executor sequential --event-handlers console_direct+;
+          colcon test-result --verbose"
