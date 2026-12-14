@@ -62,12 +62,31 @@ apt_install \
   ros-jazzy-launch-testing-ros \
   ros-jazzy-ament-cmake-pytest
 
+echo "==> Navigation: Nav2 and SLAM Toolbox"
+apt_install \
+  ros-jazzy-ament-cmake-gtest \
+  ros-jazzy-diagnostic-msgs \
+  ros-jazzy-nav2-amcl \
+  ros-jazzy-nav2-behaviors \
+  ros-jazzy-nav2-bt-navigator \
+  ros-jazzy-nav2-controller \
+  ros-jazzy-nav2-costmap-2d \
+  ros-jazzy-nav2-dwb-controller \
+  ros-jazzy-nav2-lifecycle-manager \
+  ros-jazzy-nav2-map-server \
+  ros-jazzy-nav2-msgs \
+  ros-jazzy-nav2-navfn-planner \
+  ros-jazzy-nav2-planner \
+  ros-jazzy-rclcpp-components \
+  ros-jazzy-slam-toolbox
+
 echo "==> Build and test tools"
 apt_install \
   build-essential \
   libgl1-mesa-dri \
   mesa-utils \
   python3-colcon-common-extensions \
+  python3-numpy \
   python3-pytest \
   python3-rosdep \
   python3-yaml

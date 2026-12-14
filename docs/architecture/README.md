@@ -78,9 +78,9 @@ Every velocity command passes through the safety gate, whether Nav2 or a learned
 
 **Robot agent (`aether_robot_agent`).** The robot's own view of itself: validated state, battery, current task, heartbeat. It computes bids for the auction and decides when to charge.
 
-**Navigation (`aether_navigation`).** Nav2 in each robot's namespace, with a local controller for dynamic obstacles. SLAM Toolbox builds the map once; AMCL localises against it.
+**Navigation (`aether_navigation`).** Nav2 in each robot's namespace: A\* for the route, DWB for steering around obstacles, and AMCL for localisation. The fleet shares two maps, both drawn from the scenario file: one shows what a LiDAR can see and is for localisation, the other also blocks restricted zones and is for planning. SLAM Toolbox can build a map from sensor data alone, and a report compares it with the real layout.
 
-**Safety (`aether_safety`).** The last node before the wheels. It limits speed and acceleration, stops for close obstacles, and stops when commands or scans go stale. It is written in C++ because its latency matters. It logs collisions and near misses as separate events.
+**Safety (`aether_safety`).** The velocity gate, the last node before the wheels. Twenty times a second it predicts the robot's motion, including the momentum it already has, and slows or stops any command after which the robot could no longer brake in time. It tells moving obstacles from stationary ones by comparing scans, and gives moving ones more room. It also stops the robot when commands or scans stop arriving. Collisions (bumper contact) and near misses are counted separately. It is written in C++ because its latency matters.
 
 **Task allocation (`aether_task_allocator`).** Nearest-robot, Hungarian and auction methods behind one interface. All three use one normalised cost function, so differences come from the method and not from its weights.
 
@@ -111,7 +111,8 @@ flowchart LR
   bringup --> fleet[aether_fleet_manager]
   simulation --> description[aether_description]
   simulation --> core[aether_core]
-  navigation --> safety[aether_safety]
+  simulation --> safety[aether_safety]
+  navigation --> core
   fleet --> allocator[aether_task_allocator]
   fleet --> planner[aether_planner]
   fleet --> interfaces[aether_interfaces]
@@ -121,7 +122,6 @@ flowchart LR
   allocator --> interfaces
   planner --> core
   planner --> interfaces
-  safety --> interfaces
   bringup --> agent
 ```
 
@@ -135,7 +135,11 @@ Each robot owns one namespace and one frame prefix, both equal to its name:
 
 | Topic | Type | Direction | QoS |
 |---|---|---|---|
-| `/robot_1/cmd_vel` | `geometry_msgs/Twist` | to robot | reliable |
+| `/robot_1/cmd_vel_request` | `geometry_msgs/Twist` | to the velocity gate | reliable |
+| `/robot_1/cmd_vel` | `geometry_msgs/Twist` | from the gate to the wheels; nothing else may publish here | reliable |
+| `/robot_1/diagnostics` | `diagnostic_msgs/DiagnosticArray` | from the gate: state, clearance, event counts | reliable |
+| `/robot_1/contacts` | `ros_gz_interfaces/Contacts` | from the bumper | reliable |
+| `/robot_1/navigate_to_pose` | `nav2_msgs/NavigateToPose` (action) | to robot | actions default |
 | `/robot_1/odom` | `nav_msgs/Odometry` | from robot | reliable |
 | `/robot_1/scan` | `sensor_msgs/LaserScan` | from robot | reliable |
 | `/robot_1/imu` | `sensor_msgs/Imu` | from robot | reliable |
@@ -145,7 +149,7 @@ Each robot owns one namespace and one frame prefix, both equal to its name:
 
 The QoS column gives what the bridge publishes. Reliable publishers also serve best-effort subscribers, so each consumer can choose; Nav2 subscribes to scans as best effort.
 
-Transforms are isolated twice: each robot has **its own TF topics** and **prefixed frame names** (`robot_1/odom`). Separate topics mean a robot never processes the traffic of the others. Prefixes mean that messages from different robots stay unambiguous when they meet, in a bag file, in the fleet manager or in RViz. The `tf_aggregator` node merges all robots into the global `/tf` for fleet-wide viewing; no robot depends on it.
+Transforms are isolated twice: each robot has **its own TF topics** and **prefixed frame names** (`robot_1/odom`). Separate topics mean a robot never processes the traffic of the others. Prefixes mean that messages from different robots stay unambiguous when they meet, in a bag file, in the fleet manager or in RViz. With navigation running, AMCL provides the transform from `map` to `odom`; otherwise it is fixed at the starting pose. The `tf_aggregator` node merges all robots into the global `/tf` for fleet-wide viewing; no robot depends on it.
 
 ```
 map ── robot_1/odom ── robot_1/base_footprint ── robot_1/base_link ─┬─ robot_1/lidar_link
@@ -180,11 +184,11 @@ AETHER/
 ├── aether_ws/src/             ROS 2 workspace
 │   ├── aether_core/           ROS-free library and scenario files   built
 │   ├── aether_description/    robot model                           built
-│   ├── aether_simulation/     world generator, spawning, TF merge   built
-│   ├── aether_bringup/        top-level launch, RViz, demo motion   built
+│   ├── aether_simulation/     world generator, robot spawning      built
+│   ├── aether_bringup/        top-level launch, RViz, TF merge     built
 │   ├── aether_interfaces/     messages, services, actions           M3
-│   ├── aether_navigation/     Nav2 configuration                    M2
-│   ├── aether_safety/         velocity gate (C++)                   M2
+│   ├── aether_navigation/     Nav2, AMCL, maps, SLAM                built
+│   ├── aether_safety/         velocity gate (C++)                   built
 │   ├── aether_robot_agent/    robot state, battery, bidding         M3
 │   ├── aether_fleet_manager/  tasks, health, reassignment           M3
 │   ├── aether_task_allocator/ allocation node                       M4
@@ -193,7 +197,7 @@ AETHER/
 ├── backend/                   FastAPI service                       M9
 ├── aether_dashboard/          React application                     M9
 ├── database/migrations/                                             M9
-├── experiments/               configurations, raw results, reports  M10
+├── experiments/               trial scripts and raw results         grows with each milestone
 └── docs/
 ```
 
@@ -204,8 +208,8 @@ Directories are created when they have content.
 | Milestone | Delivers | Verified by |
 |---|---|---|
 | **M1 Foundation** (*built*) | Environment, warehouse, robot, three isolated robots, RViz | Launch test: isolation, odometry, LiDAR, TF |
-| M2 Navigation and safety | SLAM map, AMCL, Nav2 per robot, velocity gate | Goal success rate; gate stops the robot for a sudden obstacle |
-| M3 Fleet core | Interfaces, robot agent, fleet manager, task generator, battery | A delivery completes end to end; low battery sends a robot to charge |
+| **M2 Navigation and safety** (*built*) | Maps, AMCL, Nav2 per robot, velocity gate, SLAM comparison | Goal success rate; gate stops the robot for a sudden obstacle |
+| M3 Fleet core | Interfaces, robot agent, fleet manager, task generator, battery; robots announce their intentions | A delivery completes end to end; low battery sends a robot to charge |
 | M4 Allocation | Nearest, Hungarian, auction | Hungarian matches brute force on small cases |
 | M5 Multi-robot planning | A\*, Dijkstra, CA\*, CBS, reservations, deadlock recovery | No vertex or edge conflicts in plans; CBS cost matches exhaustive search |
 | M6 Dynamics and faults | Scenarios B and C, moving obstacles, failure injection | Tasks of a killed robot are completed by others |
